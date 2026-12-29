@@ -16,9 +16,9 @@ button,input,textarea{font:inherit}.hero{min-height:330px;display:flex;align-ite
 .lang{display:flex;gap:6px}
 .lang button{border:1px solid #51463f;color:var(--cream);background:#1b1b1a;padding:8px 14px;border-radius:20px;cursor:pointer}.lang button.active{background:var(--copper);border-color:var(--copper);color:#fff}
 main{max-width:1120px;margin:auto;padding:20px 16px 60px}.section-title{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:22px 0 16px}.section-title h2{margin:0;font-size:22px}.section-title span{color:var(--muted);font-size:12px}
-.categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.category{position:relative;overflow:hidden;min-height:185px;border:1px solid #70442f;border-radius:14px;background:#222;cursor:pointer;text-align:left;padding:0;color:white}.category img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}.category:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.05),rgba(0,0,0,.82))}.category:hover img{transform:scale(1.05)}.category.active{outline:2px solid var(--copper)}.category .catlabel{position:absolute;z-index:1;right:16px;bottom:16px;left:16px;text-shadow:0 2px 10px #000}.catlabel b{display:block;color:#fff;font-size:17px}.catlabel small{display:block;color:#f0b18b;margin-top:5px;font-size:14px}
+.categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.category{position:relative;overflow:hidden;min-height:165px;border:1px solid #70442f;border-radius:14px;background:linear-gradient(135deg,#2a1f1a,#141312);cursor:pointer;text-align:left;padding:0;color:white}.category img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}.category:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.15),rgba(0,0,0,.85))}.category:hover img{transform:scale(1.05)}.category.active{outline:2px solid var(--copper)}.category .catlabel{position:absolute;z-index:1;right:16px;bottom:16px;left:16px;text-shadow:0 2px 10px #000}.catlabel b{display:block;color:#fff;font-size:17px}.catlabel small{display:block;color:#f0b18b;margin-top:5px;font-size:14px}
 .search{width:100%;margin:22px 0 6px;padding:14px 16px;border:1px solid #393735;border-radius:10px;background:#171817;color:#fff;outline:none}.search:focus{border-color:var(--copper)}
-.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item{display:flex;gap:13px;align-items:center;background:var(--panel);border:1px solid #292a28;border-radius:12px;padding:14px;min-width:0}.item img{width:92px;height:92px;object-fit:cover;border-radius:9px;background:#292929;flex-shrink:0}.info{min-width:0;flex:1}.name{display:flex;justify-content:space-between;gap:8px;align-items:start}.name h3{margin:0;font-size:16px}.price{white-space:nowrap;color:#f0a174;font-weight:bold}.arabic{font-size:13px;color:#d1c8c0;margin-top:5px}.desc,.ingredients{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}.ingredients{color:#d4a98e}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item{display:flex;gap:13px;align-items:center;background:var(--panel);border:1px solid #292a28;border-radius:12px;padding:14px;min-width:0}.info{min-width:0;flex:1}.name{display:flex;justify-content:space-between;gap:8px;align-items:start}.name h3{margin:0;font-size:16px}.price{white-space:nowrap;color:#f0a174;font-weight:bold}.arabic{font-size:13px;color:#d1c8c0;margin-top:5px}.desc,.ingredients{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}.ingredients{color:#d4a98e}
 .empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #48423d;border-radius:12px}
 .reviews-wrap{margin-top:42px;padding-top:12px;border-top:1px solid #292929}.review-box{background:var(--panel);border:1px solid #292a28;border-radius:14px;padding:18px}.review-form{display:grid;gap:12px}.review-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.review-input{flex:1;min-width:200px;padding:12px 14px;border:1px solid #393735;border-radius:10px;background:#101110;color:#fff;outline:none}.review-input:focus{border-color:var(--copper)}.stars{display:flex;gap:4px;direction:ltr}.stars button{background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:#4f4944;padding:2px 4px;transition:transform .15s,color .15s}.stars button.on{color:#f0a174}.stars button:hover{transform:scale(1.15)}.submit-btn{background:var(--copper);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:bold;cursor:pointer;width:max-content}.submit-btn:disabled{opacity:.6;cursor:not-allowed}.review-status{font-size:13px;color:#f0b18b}.reviews-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.rev-card{background:var(--panel);border:1px solid #292a28;border-radius:12px;padding:14px}.rev-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.rev-stars{color:#f0a174;letter-spacing:1px;font-size:14px}.rev-comment{margin:8px 0 6px;font-size:13px;line-height:1.6;color:#e3ddd6}.rev-date{font-size:11px;color:var(--muted)}
 .pay-modal[hidden]{display:none}
@@ -29,8 +29,8 @@ main{max-width:1120px;margin:auto;padding:20px 16px 60px}.section-title{display:
 .pay-value{background:#101110;border:1px solid #393735;border-radius:10px;padding:12px;font-size:17px;font-weight:bold;color:#f0a174;text-align:center;direction:ltr;user-select:all}
 footer{text-align:center;padding:28px 16px;color:#817b75;border-top:1px solid #292929;font-size:12px}
 [dir=rtl] .name,[dir=rtl] .rev-head{flex-direction:row-reverse}[dir=rtl] .catlabel{text-align:right}
-@media(max-width:700px){.hero{min-height:260px}.categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category{min-height:155px}.items,.reviews-list{grid-template-columns:1fr}.topbar{padding:10px 14px}}
-@media(max-width:390px){.categories{grid-template-columns:1fr}.category{min-height:165px}}
+@media(max-width:700px){.hero{min-height:260px}.categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.category{min-height:145px}.items,.reviews-list{grid-template-columns:1fr}.topbar{padding:10px 14px}}
+@media(max-width:390px){.categories{grid-template-columns:1fr}.category{min-height:150px}}
 </style></head>
 <body>
 <header class="hero" aria-label="TRIPLE Cover"></header>
@@ -56,7 +56,7 @@ footer{text-align:center;padding:28px 16px;color:#817b75;border-top:1px solid #2
     <span id="instaLabel" class="icon-label">InstaPay</span>
   </button>
 </div>
-<div class="section-title"><h2 id="categoriesTitle">Explore Categories</h2><span id="countLabel">9 categories</span></div>
+<div class="section-title"><h2 id="categoriesTitle">Explore Categories</h2><span id="countLabel">15 categories</span></div>
 <div class="categories" id="categories"></div>
 <input id="search" class="search" type="search" placeholder="Search the menu…">
 <div class="section-title"><h2 id="menuTitle">Our Menu</h2><span id="itemsCount"></span></div>
@@ -105,27 +105,36 @@ footer{text-align:center;padding:28px 16px;color:#817b75;border-top:1px solid #2
 </div>
 
 <script>
-const CSV_URL='https://docs.google.com/spreadsheets/d/e/2PACX-1vSk_WV5mh0LkB8DkYA-4stfnF6NG_14DL3TWy7ZFOOyQ8Kve2ZGp6RjbOp32kfq6w/pub?gid=2019994113&single=true&output=csv';
+// ضع هنا رابط CSV المنشور من الشيت الجديد (File -> Share -> Publish to web -> CSV)
+const CSV_URL='PUT_YOUR_NEW_PUBLISHED_CSV_URL_HERE';
 const REVIEWS_API='https://script.google.com/macros/s/AKfycbw3WnwnT3bqVfQh6QO5VTqhEGCpvI_BWYR4IBknBcGhGiLnbcADIWaHHh4hCc-cV7-n/exec';
 const FACEBOOK_URL='https://www.facebook.com/TriplrDrivrthru/';
 const VF_CASH_NUMBER='01007065690';
 const INSTAPAY_HANDLE='01067094694';
+
 const categories=[
-['Hot Coffee','القهوة الساخنة','hot-coffee'],
-['Iced Coffee','القهوة المثلجة','iced-coffee'],
-['Frappe & Blended Drinks','الفرابيه والمشروبات المثلجة','frappe-blended'],
-['Fresh Juices','العصائر الطازجة','fresh-juices'],
-['Mojito & Mocktails','الموهيتو والمشروبات المنعشة','mojito-mocktails'],
-['Milkshake','ميلك شيك','milkshake'],
-['Hot Drinks & Tea','المشروبات الساخنة والشاي','hot-drinks-tea'],
-['Ice Cream & Extras','الآيس كريم والإضافات','ice-cream-extras'],
-['TRIPLE Signature','مشروبات تريبل المميزة','triple-signature']
+  ['Iced Coffee','القهوة المثلجة / أيس كوفي','iced-coffee'],
+  ['Milkshake','ميلك شيك','milkshake'],
+  ['Ice Cream','أيس كريم','ice-cream-extras'],
+  ['Mojito','موهيتو','mojito-mocktails'],
+  ['Smoothie','سموزي','smoothie'],
+  ['Fresh Juices','فريشات','fresh-juices'],
+  ['Cocktail','كوكتيل','cocktail'],
+  ['Frappe','فرابيه','frappe-blended'],
+  ['Hot Coffee','القهوة الساخنة','hot-coffee'],
+  ['Hot Drinks','المشروبات الساخنة','hot-drinks-tea'],
+  ['Plan (B)','بلان (B)','triple-signature'],
+  ['Soft Drinks','المشروبات الغازية','soft-drinks'],
+  ['Energy Drinks','مشروبات الطاقة','energy-drinks'],
+  ['Add-ons','الإضافات','add-ons'],
+  ['Triple Waffle','تريبل وافل','triple-waffle']
 ];
+
 let data=[],reviews=[],lang='en',selectedCategory='',selectedRating=5,currentPayText='';
 function parseCSV(s){let out=[],row=[],v='',q=false;for(let i=0;i<s.length;i++){let c=s[i],n=s[i+1];if(c=='"'&&q&&n=='"'){v+='"';i++}else if(c=='"'){q=!q}else if(c==','&&!q){row.push(v);v=''}else if((c=='\n'||c=='\r')&&!q){if(c=='\r'&&n=='\n')i++;row.push(v);if(row.some(x=>x!==''))out.push(row);row=[];v=''}else v+=c}if(v!==''||row.length){row.push(v);out.push(row)}return out}
 function esc(x){return String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';')}
 function drawCategories(){
-  document.getElementById('categories').innerHTML=categories.map(c=>`<button class="category ${selectedCategory===c[0]?'active':''}" data-cat="${esc(c[0])}"><img src="assets/categories/${c[2]}.jpg" alt=""><span class="catlabel"><b>${lang==='en'?esc(c[0]):esc(c[1])}</b><small>${lang==='en'?'Explore menu':'استكشف المنيو'} ↗</small></span></button>`).join('');
+  document.getElementById('categories').innerHTML=categories.map(c=>`<button class="category ${selectedCategory===c[0]?'active':''}" data-cat="${esc(c[0])}"><img src="assets/categories/${c[2]}.jpg" alt="" onerror="this.style.display='none'"><span class="catlabel"><b>${lang==='en'?esc(c[0]):esc(c[1])}</b><small>${lang==='en'?'Explore menu':'استكشف المنيو'} ↗</small></span></button>`).join('');
   document.querySelectorAll('.category').forEach(b=>b.onclick=()=>{
     selectedCategory=selectedCategory===b.dataset.cat?'':b.dataset.cat;
     drawCategories();
@@ -138,11 +147,10 @@ function drawItems(){
   const list=data.filter(x=>(!selectedCategory||x.cat===selectedCategory)&&[x.name,x.ar,x.desc,x.ingEn,x.ingAr].join(' ').toLowerCase().includes(term));
   document.getElementById('itemsCount').textContent=list.length;
   document.getElementById('items').innerHTML=list.length?list.map(x=>{
-    const hasImg=x.image&&x.image.trim();
-    const priceText=x.price&&x.price.trim()?esc(x.price.trim())+' EGP':(lang==='en'?'Price soon':'السعر قريبًا');
+    const cleanPrice=String(x.price||'').replace(/[^\d.]/g,'').trim();
+    const priceText=cleanPrice?esc(cleanPrice)+' EGP':(lang==='en'?'Price soon':'السعر قريبًا');
     const ing=lang==='en'?x.ingEn:x.ingAr;
     return `<article class="item">
-      ${hasImg?`<img src="${esc(x.image.trim())}" alt="${esc(x.name)}" loading="lazy">`:''}
       <div class="info">
         <div class="name"><h3>${esc(lang==='en'?x.name:x.ar||x.name)}</h3><span class="price">${priceText}</span></div>
         ${lang==='en'&&x.ar?`<div class="arabic">${esc(x.ar)}</div>`:''}
@@ -150,7 +158,7 @@ function drawItems(){
         ${ing?`<div class="ingredients">${lang==='en'?'Ingredients: ':'المكونات: '}${esc(ing)}</div>`:''}
       </div>
     </article>`;
-  }).join(''):'<div class="empty">No matching items</div>';
+  }).join(''):`<div class="empty">${lang==='en'?'No matching items':'لا توجد أصناف مطابقة'}</div>`;
 }
 function drawStars(){
   document.querySelectorAll('#starPicker button').forEach(b=>{
@@ -179,7 +187,7 @@ function setLang(l){
   document.getElementById('vfLabel').textContent=l==='en'?'Vodafone Cash':'فودافون كاش';
   document.getElementById('instaLabel').textContent=l==='en'?'InstaPay':'إنستاباي';
   document.getElementById('categoriesTitle').textContent=l==='en'?'Explore Categories':'الأقسام الرئيسية';
-  document.getElementById('countLabel').textContent=l==='en'?'9 categories':'9 أقسام';
+  document.getElementById('countLabel').textContent=l==='en'?'15 categories':'15 قسم';
   document.getElementById('menuTitle').textContent=l==='en'?'Our Menu':'المنيو';
   document.getElementById('search').placeholder=l==='en'?'Search the menu…':'ابحث في المنيو…';
   document.getElementById('reviewsTitle').textContent=l==='en'?'Customer Reviews':'آراء العملاء وتقييم المكان';
@@ -195,12 +203,25 @@ async function load(){
     const res=await fetch(CSV_URL);
     if(!res.ok)throw Error('CSV unavailable');
     const raw=parseCSV(await res.text());
-    data=raw.slice(1).filter(r=>r[0]&&r[1]).map(r=>({
-      cat:r[0],name:r[1],ar:r[2],price:r[3],desc:r[4],image:r[5],
-      available:String(r[6]).toLowerCase()!=='false',
-      featured:String(r[7]).toLowerCase()==='true',
-      ingEn:r[8]||'',ingAr:r[9]||''
-    })).filter(x=>x.available);
+    // البحث عن صف العناوين تلقائياً لتخطي لوحة الملخص (Scorecard)
+    const headerIdx=raw.findIndex(r=>r.some(cell=>String(cell).toLowerCase().includes('category (english)')));
+    const rows=headerIdx>=0?raw.slice(headerIdx+1):raw.slice(1);
+    const colCatEn=headerIdx>=0?raw[headerIdx].findIndex(c=>String(c).toLowerCase().includes('category (english)')):2;
+    const colItemAr=headerIdx>=0?raw[headerIdx].findIndex(c=>String(c).toLowerCase().includes('item (arabic)')):3;
+    const colItemEn=headerIdx>=0?raw[headerIdx].findIndex(c=>String(c).toLowerCase().includes('item (english)')):4;
+    const colPrice=headerIdx>=0?raw[headerIdx].findIndex(c=>String(c).toLowerCase().includes('price')):5;
+    const colNotes=headerIdx>=0?raw[headerIdx].findIndex(c=>String(c).toLowerCase().includes('notes')):6;
+    const colIngAr=headerIdx>=0?raw[headerIdx].findIndex(c=>String(c).toLowerCase().includes('ingredients (arabic)')):7;
+    const colIngEn=headerIdx>=0?raw[headerIdx].findIndex(c=>String(c).toLowerCase().includes('ingredients (english)')):8;
+    data=rows.filter(r=>r[colCatEn]&&r[colItemEn]).map(r=>({
+      cat:String(r[colCatEn]||'').trim(),
+      ar:String(r[colItemAr]||'').trim(),
+      name:String(r[colItemEn]||'').trim(),
+      price:String(r[colPrice]||'').trim(),
+      desc:String(r[colNotes]||'').trim(),
+      ingAr:String(r[colIngAr]||'').trim(),
+      ingEn:String(r[colIngEn]||'').trim()
+    }));
     drawCategories();
     drawItems();
   }catch(e){
@@ -217,58 +238,4 @@ async function loadReviews(){
 }
 function openPayModal(title,value){
   currentPayText=value;
-  document.getElementById('payTitle').textContent=title;
-  document.getElementById('payValue').textContent=value;
-  document.getElementById('payMsg').textContent='';
-  document.getElementById('payCopy').textContent=lang==='en'?'Copy':'نسخ';
-  document.getElementById('payModal').hidden=false;
-}
-document.getElementById('fbLink').href=FACEBOOK_URL;
-document.getElementById('vfBtn').onclick=()=>openPayModal(lang==='en'?'Vodafone Cash':'فودافون كاش',VF_CASH_NUMBER);
-document.getElementById('instapayBtn').onclick=()=>openPayModal('InstaPay',INSTAPAY_HANDLE);
-document.getElementById('payClose').onclick=()=>{document.getElementById('payModal').hidden=true};
-document.getElementById('payModal').onclick=e=>{if(e.target.id==='payModal')e.currentTarget.hidden=true};
-document.getElementById('payCopy').onclick=async()=>{
-  try{
-    await navigator.clipboard.writeText(currentPayText);
-    document.getElementById('payMsg').textContent=lang==='en'?'Copied!':'تم النسخ!';
-  }catch{
-    document.getElementById('payMsg').textContent=lang==='en'?'Select and copy manually':'انسخ الرقم يدويًا';
-  }
-};
-document.querySelectorAll('#starPicker button').forEach(b=>{b.onclick=()=>{selectedRating=Number(b.dataset.v);drawStars()}});
-document.getElementById('reviewForm').onsubmit=async e=>{
-  e.preventDefault();
-  const status=document.getElementById('revStatus');
-  const btn=document.getElementById('revSubmit');
-  if(!REVIEWS_API.startsWith('http')){
-    status.textContent=lang==='en'?'Add your Apps Script URL first.':'أضف رابط Apps Script أولاً.';
-    return;
-  }
-  const name=document.getElementById('revName').value.trim()||(lang==='en'?'Guest':'عميل');
-  const comment=document.getElementById('revComment').value.trim();
-  if(!comment)return;
-  btn.disabled=true;
-  status.textContent=lang==='en'?'Sending…':'جاري الإرسال…';
-  try{
-    await fetch(REVIEWS_API,{method:'POST',mode:'no-cors',body:JSON.stringify({name,rating:selectedRating,comment})});
-    reviews.unshift({name,rating:selectedRating,comment,date:new Date().toLocaleDateString('en-GB')});
-    drawReviews();
-    e.target.reset();
-    selectedRating=5;
-    drawStars();
-    status.textContent=lang==='en'?'Thank you for your review!':'شكرًا لتقييمك!';
-  }catch(err){
-    status.textContent=lang==='en'?'Could not send review, try again.':'تعذر الإرسال، حاول مرة أخرى.';
-  }finally{
-    btn.disabled=false;
-  }
-};
-document.getElementById('enBtn').onclick=()=>setLang('en');
-document.getElementById('arBtn').onclick=()=>setLang('ar');
-document.getElementById('search').oninput=drawItems;
-setLang('en');
-drawStars();
-load();
-loadReviews();
-</script></body></html>
+  document.getElementById('payTitle').
