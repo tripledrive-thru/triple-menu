@@ -1,0 +1,156 @@
+,,,,,,,,
+,Triple Menu - قائمة المشروبات والحلويات,,,,,,,
+,,,,,,,,
+,Total Categories,,Total Items,Priced Items,Pending Prices,,,
+,15,,149,15,134,,,
+,,,,,,,,
+,Category (Arabic),Category (English),Item (Arabic),Item (English),Price (EGP),Notes,Ingredients (Arabic),Ingredients (English)
+,القهوة المثلجة / أيس كوفي,Iced Coffee,أيس أمريكانو,Iced Americano,,,إسبريسو، ماء بارد، ثلج,"Espresso, Cold Water, Ice"
+,القهوة المثلجة / أيس كوفي,Iced Coffee,أيس لاتيه,Iced Latte,,,إسبريسو، لبن، ثلج,"Espresso, Milk, Ice"
+,القهوة المثلجة / أيس كوفي,Iced Coffee,أيس إسبانيش لاتيه,Iced Spanish Latte,,,إسبريسو، لبن، حليب مكثف محلى، ثلج,"Espresso, Milk, Condensed Milk, Ice"
+,القهوة المثلجة / أيس كوفي,Iced Coffee,أيس موكا,Iced Mocha,,,إسبريسو، لبن، صوص شوكولاتة، ثلج,"Espresso, Milk, Chocolate Sauce, Ice"
+,القهوة المثلجة / أيس كوفي,Iced Coffee,أيس وايت موكا,Iced White Mocha,,,إسبريسو، لبن، صوص شوكولاتة بيضاء، ثلج,"Espresso, Milk, White Chocolate Sauce, Ice"
+,القهوة المثلجة / أيس كوفي,Iced Coffee,أيس كراميل لاتيه,Iced Caramel Latte,,,إسبريسو، لبن، سيرب كراميل، ثلج,"Espresso, Milk, Caramel Syrup, Ice"
+,القهوة المثلجة / أيس كوفي,Iced Coffee,أيس كابتشينو,Iced Cappuccino,,,إسبريسو، لبن بارد، رغوة لبن، ثلج,"Espresso, Cold Milk, Milk Foam, Ice"
+,ميلك شيك,Milkshake,شوكولاتة,Chocolate Milkshake,,,لبن، آيس كريم شوكولاتة، صوص شوكولاتة,"Milk, Chocolate Ice Cream, Chocolate Sauce"
+,ميلك شيك,Milkshake,فراولة,Strawberry Milkshake,,,لبن، آيس كريم فراولة، صوص فراولة,"Milk, Strawberry Ice Cream, Strawberry Sauce"
+,ميلك شيك,Milkshake,فانيليا,Vanilla Milkshake,,,لبن، آيس كريم فانيليا، سيرب فانيليا,"Milk, Vanilla Ice Cream, Vanilla Syrup"
+,ميلك شيك,Milkshake,أوريو,Oreo Milkshake,,,لبن، بسكويت أوريو، آيس كريم فانيليا,"Milk, Oreo Biscuits, Vanilla Ice Cream"
+,ميلك شيك,Milkshake,لوتس,Lotus Milkshake,,,لبن، بسكويت لوتس، زبدة لوتس، آيس كريم,"Milk, Lotus Biscuits, Lotus Spread, Ice Cream"
+,ميلك شيك,Milkshake,كيندر,Kinder Milkshake,,,لبن، شوكولاتة كيندر، آيس كريم فانيليا,"Milk, Kinder Chocolate, Vanilla Ice Cream"
+,ميلك شيك,Milkshake,نوتيلا,Nutella Milkshake,,,لبن، نوتيلا، آيس كريم فانيليا,"Milk, Nutella, Vanilla Ice Cream"
+,ميلك شيك,Milkshake,مانجو,Mango Milkshake,,,لبن، مانجو، آيس كريم فانيليا,"Milk, Mango, Vanilla Ice Cream"
+,ميلك شيك,Milkshake,كيت كات,KitKat Milkshake,,,لبن، شوكولاتة كيت كات، آيس كريم فانيليا,"Milk, KitKat Chocolate, Vanilla Ice Cream"
+,ميلك شيك,Milkshake,بنانا شيك,Banana Shake,,موز - أيس كريم - صوص كراميل - مانجو / Banana - Ice Cream - Caramel Sauce - Mango,موز - أيس كريم - صوص كراميل - مانجو,Banana - Ice Cream - Caramel Sauce - Mango
+,أيس كريم,Ice Cream,فانيليا,Vanilla,,إضافة فاكهة على أي نوع +10 / Add fruit on any flavor +10,آيس كريم فانيليا,Vanilla Ice Cream
+,أيس كريم,Ice Cream,شوكولاتة,Chocolate,,إضافة فاكهة على أي نوع +10 / Add fruit on any flavor +10,آيس كريم شوكولاتة,Chocolate Ice Cream
+,أيس كريم,Ice Cream,فراولة,Strawberry,,إضافة فاكهة على أي نوع +10 / Add fruit on any flavor +10,آيس كريم فراولة,Strawberry Ice Cream
+,أيس كريم,Ice Cream,مانجو,Mango,,إضافة فاكهة على أي نوع +10 / Add fruit on any flavor +10,آيس كريم مانجو,Mango Ice Cream
+,أيس كريم,Ice Cream,فستق,Pistachio,,إضافة فاكهة على أي نوع +10 / Add fruit on any flavor +10,آيس كريم فستق,Pistachio Ice Cream
+,أيس كريم,Ice Cream,أوريو,Oreo,,إضافة فاكهة على أي نوع +10 / Add fruit on any flavor +10,آيس كريم فانيليا، قطع بسكويت أوريو,"Vanilla Ice Cream, Oreo Biscuit Pieces"
+,أيس كريم,Ice Cream,قهوة,Coffee,,إضافة فاكهة على أي نوع +10 / Add fruit on any flavor +10,آيس كريم بنكهة القهوة,Coffee Flavored Ice Cream
+,أيس كريم,Ice Cream,لوتس,Lotus,,إضافة فاكهة على أي نوع +10 / Add fruit on any flavor +10,آيس كريم فانيليا، بسكويت وزبدة لوتس,"Vanilla Ice Cream, Lotus Biscuit & Spread"
+,موهيتو,Mojito,موهيتو كلاسيك,Classic Mojito,,,ليمون، نعناع، مياه صودا، سكر، ثلج,"Lemon, Mint, Soda Water, Sugar, Ice"
+,موهيتو,Mojito,موهيتو بلو,Blue Mojito,,,ليمون، نعناع، سيرب بلو كوراكاو، صودا، ثلج,"Lemon, Mint, Blue Curacao Syrup, Soda Water, Ice"
+,موهيتو,Mojito,موهيتو فراولة,Strawberry Mojito,,,فراولة، ليمون، نعناع، صودا، ثلج,"Strawberries, Lemon, Mint, Soda Water, Ice"
+,موهيتو,Mojito,موهيتو باشن فروت,Passion Fruit Mojito,,,باشن فروت، ليمون، نعناع، صودا، ثلج,"Passion Fruit, Lemon, Mint, Soda Water, Ice"
+,موهيتو,Mojito,بلو لاجون,Blue Lagoon,,,سيرب بلو كوراكاو، ليمون، صودا، ثلج,"Blue Curacao Syrup, Lemon, Soda Water, Ice"
+,موهيتو,Mojito,صن رايز,Sunrise,,,عصير برتقال، سيرب جرينادين، ثلج,"Orange Juice, Grenadine Syrup, Ice"
+,موهيتو,Mojito,تروبيكال ميكس,Tropical Mix,,,عصير أناناس، عصير برتقال، مانجو، ثلج,"Pineapple Juice, Orange Juice, Mango, Ice"
+,موهيتو,Mojito,ووترميلون كولر (موسمي),Watermelon Cooler (Seasonal),,,بطيخ، عصير ليمون، نعناع، ثلج,"Watermelon, Lemon Juice, Mint, Ice"
+,موهيتو,Mojito,شيري كولا,Cherry Cola,,,سيرب كرز، كولا، ليمون، ثلج,"Cherry Syrup, Cola, Lemon, Ice"
+,سموزي,Smoothie,مانجو,Mango Smoothie,,,مانجو طبيعية، ثلج، سكر اختياري,"Fresh Mango, Ice, Sugar (Optional)"
+,سموزي,Smoothie,ليمون نعناع,Lemon Mint Smoothie,,,ليمون طازج، نعناع، ثلج، سكر,"Fresh Lemon, Mint, Ice, Sugar"
+,سموزي,Smoothie,فراولة,Strawberry Smoothie,,,فراولة طبيعية، ثلج، سكر اختياري,"Fresh Strawberry, Ice, Sugar (Optional)"
+,سموزي,Smoothie,بطيخ (موسمي),Watermelon Smoothie (Seasonal),,,بطيخ طبيعي، ثلج، سكر اختياري,"Fresh Watermelon, Ice, Sugar (Optional)"
+,سموزي,Smoothie,كيوي,Kiwi Smoothie,,,كيوي طازج، ثلج، سكر اختياري,"Fresh Kiwi, Ice, Sugar (Optional)"
+,سموزي,Smoothie,بلو بيري,Blueberry Smoothie,,,بيوريه توت أزرق، ثلج، ماء,"Blueberry Puree, Ice, Water"
+,سموزي,Smoothie,ميكس بيري,Mixed Berry Smoothie,,,بيوريه توت مشكل، ثلج، ماء,"Mixed Berry Puree, Ice, Water"
+,فريشات,Fresh Juices,برتقال,Orange,,,برتقال طازج، ماء اختياري,"Fresh Orange, Water (Optional)"
+,فريشات,Fresh Juices,مانجو,Mango,,,مانجو طازجة، ماء أو لبن,"Fresh Mango, Water or Milk"
+,فريشات,Fresh Juices,فراولة,Strawberry,,,لبن، آيس كريم فراولة، صوص فراولة,"Milk, Strawberry Ice Cream, Strawberry Sauce"
+,فريشات,Fresh Juices,جوافة,Guava,,,جوافة طازجة، ماء، سكر اختياري,"Fresh Guava, Water, Sugar (Optional)"
+,فريشات,Fresh Juices,ليمون,Lemon,,,ليمون طازج، ماء، سكر,"Fresh Lemon, Water, Sugar"
+,فريشات,Fresh Juices,بطيخ,Watermelon,,,بطيخ طازج,Fresh Watermelon
+,فريشات,Fresh Juices,كيوي,Kiwi,,,كيوي طازج، ماء، سكر اختياري,"Fresh Kiwi, Water, Sugar (Optional)"
+,فريشات,Fresh Juices,رمان,Pomegranate,,,رمان طازج,Fresh Pomegranate
+,فريشات,Fresh Juices,موز باللبن,Banana with Milk,,,موز، لبن، سكر اختياري,"Banana, Milk, Sugar (Optional)"
+,فريشات,Fresh Juices,ليمون نعناع,Lemon Mint,,,ليمون طازج، أوراق نعناع، ماء، سكر,"Fresh Lemon, Mint Leaves, Water, Sugar"
+,فريشات,Fresh Juices,عناب,Hibiscus / Karkadeh,,,زهور كركديه طبيعية، ماء بارد، سكر,"Natural Hibiscus Flowers, Cold Water, Sugar"
+,فريشات,Fresh Juices,كنتالوب,Cantaloupe,,,كنتالوب طازج، ماء، سكر اختياري,"Fresh Cantaloupe, Water, Sugar (Optional)"
+,فريشات,Fresh Juices,بلح باللبن,Dates with Milk,,,بلح رطب، لبن، سكر اختياري,"Fresh Dates, Milk, Sugar (Optional)"
+,فريشات,Fresh Juices,جوافة نعناع,Guava Mint,,,جوافة طازجة، أوراق نعناع، ماء، سكر,"Fresh Guava, Mint Leaves, Water, Sugar"
+,فريشات,Fresh Juices,ليمون فرنساوي,French Lemon,,,ليمون طازج، نعناع، لبن أو ماء، سكر,"Fresh Lemon, Mint, Milk or Water, Sugar"
+,كوكتيل,Cocktail,فلوريدا,Florida,,,عصير مانجو، عصير فراولة، عصير جوافة، قطع فواكه,"Mango Juice, Strawberry Juice, Guava Juice, Fruit Pieces"
+,كوكتيل,Cocktail,كيوي مانجو,Kiwi Mango,,,كيوي طازج، مانجو طازجة، سكر اختياري,"Fresh Kiwi, Fresh Mango, Sugar (Optional)"
+,كوكتيل,Cocktail,برقوق مانجو,Plum Mango,,,برقوق طازج، مانجو طازجة، سكر اختياري,"Fresh Plum, Fresh Mango, Sugar (Optional)"
+,كوكتيل,Cocktail,أفوكادو,Avocado,,,أفوكادو طازج، لبن، عسل، مكسرات اختيارية,"Fresh Avocado, Milk, Honey, Nuts (Optional)"
+,كوكتيل,Cocktail,ميكس تريبل,Triple Mix,,,مزيج فواكه تريبل الخاص، عسل، قطع فواكه,"Special Triple Fruit Mix, Honey, Fruit Pieces"
+,فرابيه,Frappe,فرابيه,Frappe,,,قهوة، لبن، ثلج، خليط فرابيه,"Coffee, Milk, Ice, Frappe Mix"
+,فرابيه,Frappe,فرابيه كراميل,Caramel Frappe,,,قهوة، لبن، صوص كراميل، ثلج، خليط فرابيه,"Coffee, Milk, Caramel Sauce, Ice, Frappe Mix"
+,فرابيه,Frappe,فرابيه موكا,Mocha Frappe,,,قهوة، لبن، صوص شوكولاتة، ثلج، خليط فرابيه,"Coffee, Milk, Chocolate Sauce, Ice, Frappe Mix"
+,فرابيه,Frappe,فرابيه فانيليا,Vanilla Frappe,,,لبن، سيرب فانيليا، ثلج، خليط فرابيه,"Milk, Vanilla Syrup, Ice, Frappe Mix"
+,فرابيه,Frappe,فرابيه أوريو,Oreo Frappe,,,لبن، بسكويت أوريو، آيس كريم، ثلج,"Milk, Oreo Biscuits, Ice Cream, Ice"
+,فرابيه,Frappe,فرابيه لوتس,Lotus Frappe,,,لبن، بسكويت لوتس، زبدة لوتس، آيس كريم، ثلج,"Milk, Lotus Biscuits, Lotus Spread, Ice Cream, Ice"
+,فرابيه,Frappe,فرابيه شوكولاتة,Chocolate Frappe,,,لبن، صوص شوكولاتة، آيس كريم، ثلج,"Milk, Chocolate Sauce, Ice Cream, Ice"
+,فرابيه,Frappe,فرابيه بستاشيو,Pistachio Frappe,,,لبن، صوص بستاشيو، آيس كريم، ثلج، خليط فرابيه,"Milk, Pistachio Sauce, Ice Cream, Ice, Frappe Mix"
+,القهوة الساخنة,Hot Coffee,قهوة تركي سادة,Turkish Coffee Plain,,,قهوة تركي مطحونة ناعم، ماء، سكر اختياري,"Finely Ground Coffee, Water, Sugar (Optional)"
+,القهوة الساخنة,Hot Coffee,قهوة تركي محوجة,Turkish Coffee Spiced,,,قهوة تركي محوجة (حبهان/توابل)، ماء، سكر اختياري,"Spiced Turkish Coffee, Water, Sugar (Optional)"
+,القهوة الساخنة,Hot Coffee,قهوة فرنساوي,French Coffee,,,قهوة مطحونة، لبن، ماء، سكر اختياري,"Ground Coffee, Milk, Water, Sugar (Optional)"
+,القهوة الساخنة,Hot Coffee,قهوة بندق,Hazelnut Coffee,,,قهوة مطحونة، نكهة بندق، لبن، سكر اختياري,"Ground Coffee, Hazelnut Flavor, Milk, Sugar (Optional)"
+,القهوة الساخنة,Hot Coffee,قهوة كراميل,Caramel Coffee,,,قهوة مطحونة، نكهة كراميل، لبن، سكر اختياري,"Ground Coffee, Caramel Flavor, Milk, Sugar (Optional)"
+,القهوة الساخنة,Hot Coffee,كوفي ميكس,Coffee Mix,,,كوفي ميكس (قهوة، مبيض، سكر)، ماء ساخن,"Coffee Mix (Coffee, Creamer, Sugar), Hot Water"
+,القهوة الساخنة,Hot Coffee,نسكافيه,Nescafe,,,قهوة سريعة الذوبان، ماء ساخن (أو لبن),"Instant Coffee, Hot Water (or Milk)"
+,القهوة الساخنة,Hot Coffee,إسبريسو,Espresso,,,قهوة مطحونة، ماء,"Ground Coffee, Water"
+,القهوة الساخنة,Hot Coffee,دوبل إسبريسو,Double Espresso,,,كمية مضاعفة من القهوة، ماء,"Double Ground Coffee, Water"
+,القهوة الساخنة,Hot Coffee,ريستريتو,Ristretto,,,قهوة مطحونة ناعم، ماء,"Finely Ground Coffee, Water"
+,القهوة الساخنة,Hot Coffee,كافيه لاتيه,Cafe Latte,,,إسبريسو، لبن مبخر، رغوة لبن,"Espresso, Steamed Milk, Milk Foam"
+,القهوة الساخنة,Hot Coffee,فلات وايت,Flat White,,,إسبريسو، لبن برغوة ناعمة,"Espresso, Microfoam Milk"
+,القهوة الساخنة,Hot Coffee,كورتادو,Cortado,,,إسبريسو، لبن دافئ,"Espresso, Warm Milk"
+,القهوة الساخنة,Hot Coffee,موكا,Mocha,,,إسبريسو، لبن، صوص شوكولاتة,"Espresso, Milk, Chocolate Sauce"
+,القهوة الساخنة,Hot Coffee,كراميل ميكاتو,Caramel Macchiato,,,إسبريسو، لبن، سيرب فانيليا، صوص كراميل,"Espresso, Milk, Vanilla Syrup, Caramel Sauce"
+,القهوة الساخنة,Hot Coffee,كراميل ميكاتو دوبل,Double Caramel Macchiato,,,دبل شوت إسبريسو، لبن، سيرب فانيليا، صوص كراميل,"Double Espresso Shot, Milk, Vanilla Syrup, Caramel Sauce"
+,المشروبات الساخنة,Hot Drinks,شاي,Tea,,,أوراق شاي أسود، ماء,"Black Tea Leaves, Water"
+,المشروبات الساخنة,Hot Drinks,شاي فتلة,Tea Bag,,,كيس شاي أسود، ماء ساخن,"Black Tea Bag, Hot Water"
+,المشروبات الساخنة,Hot Drinks,شاي حليب,Milk Tea,,,شاي أسود، لبن ساخن، ماء,"Black Tea, Hot Milk, Water"
+,المشروبات الساخنة,Hot Drinks,شاي أخضر,Green Tea,,,أوراق شاي أخضر، ماء,"Green Tea Leaves, Water"
+,المشروبات الساخنة,Hot Drinks,ينسون,Anise,,,بذور يانسون، ماء,"Anise Seeds, Water"
+,المشروبات الساخنة,Hot Drinks,كركديه,Hibiscus,,,زهور كركديه، ماء، سكر اختياري,"Hibiscus Flowers, Water, Sugar (Optional)"
+,المشروبات الساخنة,Hot Drinks,زنجبيل,Ginger,,,زنجبيل طازج، ماء، عسل اختياري,"Fresh Ginger, Water, Honey (Optional)"
+,المشروبات الساخنة,Hot Drinks,زنجبيل ليمون,Ginger Lemon,,,زنجبيل طازج، ليمون، ماء ساخن، عسل اختياري,"Fresh Ginger, Lemon, Hot Water, Honey (Optional)"
+,المشروبات الساخنة,Hot Drinks,صيدلية (كبسولة الأعشاب),Pharmacy (Herbal Capsule),,,مزيج أعشاب طبيعية دافئة، ليمون، عسل اختياري,"Natural Herbal Blend, Lemon, Honey (Optional)"
+,المشروبات الساخنة,Hot Drinks,ليمون سخن,Hot Lemon,,,ليمون طازج، ماء ساخن، سكر أو عسل اختياري,"Fresh Lemon, Hot Water, Sugar or Honey (Optional)"
+,المشروبات الساخنة,Hot Drinks,قرفة سادة,Cinnamon,,,أعواد قرفة، ماء، سكر اختياري,"Cinnamon Sticks, Water, Sugar (Optional)"
+,المشروبات الساخنة,Hot Drinks,قرفة حليب,Cinnamon Milk,,,أعواد قرفة، لبن ساخن، سكر اختياري,"Cinnamon Sticks, Hot Milk, Sugar (Optional)"
+,المشروبات الساخنة,Hot Drinks,حلبة سادة,Fenugreek,,,بذور حلبة، ماء ساخن، سكر اختياري,"Fenugreek Seeds, Hot Water, Sugar (Optional)"
+,المشروبات الساخنة,Hot Drinks,حلبة حليب,Fenugreek Milk,,,بذور حلبة، لبن ساخن، سكر اختياري,"Fenugreek Seeds, Hot Milk, Sugar (Optional)"
+,المشروبات الساخنة,Hot Drinks,حمص,Homos,,,حمص شام، طماطم، كمون، ليمون، توابل,"Chickpeas, Tomato, Cumin, Lemon, Spices"
+,المشروبات الساخنة,Hot Drinks,هوت شوكليت,Hot Chocolate,,,لبن، كاكاو، شوكولاتة,"Milk, Cocoa, Chocolate"
+,المشروبات الساخنة,Hot Drinks,وايت هوت شوكليت,White Hot Chocolate,,,لبن، شوكولاتة بيضاء,"Milk, White Chocolate"
+,المشروبات الساخنة,Hot Drinks,ماتشا لاتيه,Matcha Latte,,,بودرة ماتشا، لبن، ماء,"Matcha Powder, Milk, Water"
+,المشروبات الساخنة,Hot Drinks,تشاي لاتيه,Chai Latte,,,شاي أسود، لبن، توابل تشاي، سكر,"Black Tea, Milk, Chai Spices, Sugar"
+,المشروبات الساخنة,Hot Drinks,وايت موكا,White Mocha,,,إسبريسو، لبن مبخر، صوص شوكولاتة بيضاء,"Espresso, Steamed Milk, White Chocolate Sauce"
+,المشروبات الساخنة,Hot Drinks,سحلب سادة,Sahlab Plain,,,لبن، بودرة سحلب، سكر، مكسرات اختيارية,"Milk, Sahlab Powder, Sugar, Nuts (Optional)"
+,المشروبات الساخنة,Hot Drinks,سحلب شوكولاتة,Chocolate Sahlab,,,لبن، بودرة سحلب، شوكولاتة، سكر,"Milk, Sahlab Powder, Chocolate, Sugar"
+,المشروبات الساخنة,Hot Drinks,سحلب فواكه,Fruit Sahlab,,,لبن، بودرة سحلب، قطع فواكه طازجة، سكر,"Milk, Sahlab Powder, Fresh Fruit Pieces, Sugar"
+,المشروبات الساخنة,Hot Drinks,سحلب مكسرات,Nuts Sahlab,,,لبن، بودرة سحلب، مكسرات مشكلة، سكر,"Milk, Sahlab Powder, Mixed Nuts, Sugar"
+,المشروبات الساخنة,Hot Drinks,بستاشيو لاتيه,Pistachio Latte,,,إسبريسو، لبن مبخر، صوص بستاشيو,"Espresso, Steamed Milk, Pistachio Sauce"
+,المشروبات الساخنة,Hot Drinks,هوت سيدر,Hot Cider,,,عصير تفاح ساخن، قرفة، قرنفل,"Hot Apple Juice, Cinnamon, Cloves"
+,بلان (B),Plan (B),تريبل سيجنتشر لاتيه,Triple Signature Latte,,,إسبريسو، لبن، سيرب سيجنتشر,"Espresso, Milk, Signature Syrup"
+,بلان (B),Plan (B),جولدن كراميل,Golden Caramel,,,إسبريسو، لبن، صوص كراميل,"Espresso, Milk, Caramel Sauce"
+,بلان (B),Plan (B),تريبل بيري كولر,Triple Berry Cooler,,,توت مشكل، ليمون، صودا، ثلج,"Mixed Berries, Lemon, Soda Water, Ice"
+,بلان (B),Plan (B),صن ست باشن,Sunset Passion,,,باشن فروت، عصير برتقال، جرينادين، ثلج,"Passion Fruit, Orange Juice, Grenadine, Ice"
+,بلان (B),Plan (B),فيلفيت موكا,Velvet Mocha,,,إسبريسو، لبن، صوص شوكولاتة,"Espresso, Milk, Chocolate Sauce"
+,بلان (B),Plan (B),تروبيكال تريبل,Tropical Triple,,,مانجو، أناناس، عصير برتقال، ثلج,"Mango, Pineapple, Orange Juice, Ice"
+,المشروبات الغازية,Soft Drinks,كولا,Cola,,,مشروب غازي كولا بارد,Chilled Cola Soft Drink
+,المشروبات الغازية,Soft Drinks,بيبسي,Pepsi,,,مشروب غازي بيبسي بارد,Chilled Pepsi Soft Drink
+,المشروبات الغازية,Soft Drinks,سفن,7Up,,,مشروب غازي ليمون بارد,Chilled Lemon-Lime Soft Drink
+,المشروبات الغازية,Soft Drinks,ديو,Mountain Dew,,,مشروب غازي ماونتن ديو بارد,Chilled Mountain Dew Soft Drink
+,المشروبات الغازية,Soft Drinks,ميريندا,Mirinda,,,مشروب غازي برتقال بارد,Chilled Orange Soft Drink
+,المشروبات الغازية,Soft Drinks,في سفن,V7,,,مشروب غازي V7 بارد,Chilled V7 Soft Drink
+,المشروبات الغازية,Soft Drinks,في كولا,V Cola,,,مشروب غازي V Cola بارد,Chilled V Cola Soft Drink
+,المشروبات الغازية,Soft Drinks,فيروز,Fayrouz,,,مشروب شعير بنكهات بارد,Chilled Flavored Malt Drink
+,المشروبات الغازية,Soft Drinks,موسى,Moussy,,,مشروب شعير موسى بارد,Chilled Moussy Malt Drink
+,المشروبات الغازية,Soft Drinks,كولا دايت,Diet Cola,,,مشروب غازي كولا خالٍ من السكر,Sugar-Free Cola Soft Drink
+,المشروبات الغازية,Soft Drinks,بيبسي دايت,Diet Pepsi,,,مشروب غازي بيبسي خالٍ من السكر,Sugar-Free Pepsi Soft Drink
+,مشروبات الطاقة,Energy Drinks,ريدبول,Red Bull,,,مشروب طاقة ريدبول بارد,Chilled Red Bull Energy Drink
+,مشروبات الطاقة,Energy Drinks,تويست,Twist,,,مشروب طاقة تويست بارد,Chilled Twist Energy Drink
+,مشروبات الطاقة,Energy Drinks,غوريلا,Gorilla,,,مشروب طاقة غوريلا بارد,Chilled Gorilla Energy Drink
+,الإضافات,Add-ons,شوت إسبريسو,Espresso Shot,,,شوت إسبريسو,Espresso Coffee
+,الإضافات,Add-ons,فلافر,Flavor,,,سيرب النكهة المختارة,Selected Flavour Syrup
+,الإضافات,Add-ons,صوص إضافي,Extra Sauce,,,الصوص المختار,Selected Sauce
+,تريبل وافل,Triple Waffle,وافل,Waffle,40 EGP,,عجينة وافل طازجة، صوص واحد اختياري,"Fresh Waffle Batter, 1 Choice of Sauce"
+,تريبل وافل,Triple Waffle,وافل ميكس,Mix Waffle,45 EGP,,عجينة وافل طازجة، ميكس صوصات (نوتيلا/لوتس/وايت/كراميل),"Fresh Waffle Batter, Mixed Sauces"
+,تريبل وافل,Triple Waffle,قنبلة وافل,Waffle Bomb,60 EGP,,وافل محشي، ميكس صوصات، قطع فواكه، آيس كريم,"Stuffed Waffle, Mixed Sauces, Fruits, Ice Cream"
+,تريبل وافل,Triple Waffle,براونيز,Brownies,60 EGP,,قطعة كيك شوكولاتة براونيز غنية، صوص شوكولاتة,"Rich Chocolate Brownie, Chocolate Sauce"
+,تريبل وافل,Triple Waffle,براونيز أيس كريم,Brownies with Ice Cream,75 EGP,,قطعة براونيز دافئة، بولة آيس كريم فانيليا، صوص,"Warm Brownie, Vanilla Ice Cream Scoop, Sauce"
+,تريبل وافل,Triple Waffle,كب كيك سادة,Plain Cupcake,40 EGP,,كب كيك إسفنجي طازج,Fresh Sponge Cupcake
+,تريبل وافل,Triple Waffle,كب كيك بالصوص,Cupcake with Sauce,45 EGP,,كب كيك إسفنجي، صوص واحد اختياري,"Fresh Sponge Cupcake, 1 Choice of Sauce"
+,تريبل وافل,Triple Waffle,كب كيك صوصين,Cupcake with 2 Sauces,50 EGP,,كب كيك إسفنجي، نوعين صوص اختياري,"Fresh Sponge Cupcake, 2 Choices of Sauce"
+,تريبل وافل,Triple Waffle,ديسباسيتو,Despacito,75 EGP,,كيك شوكولاتة غارق في موس الشوكولاتة والصوص,Chocolate Cake Soaked in Mousse & Sauce
+,تريبل وافل,Triple Waffle,مولتن كيك,Molten Cake,150 EGP,,كيك شوكولاتة محشو شوكولاتة سائلة دافئة,Warm Chocolate Lava Cake
+,تريبل وافل,Triple Waffle,طاجن نوتيلا,Nutella Tajine,150 EGP,,طاجن كيك شوكولاتة مغطى بطبقة غنية من النوتيلا,Chocolate Cake Tajine Topped with Nutella
+,تريبل وافل,Triple Waffle,ميني دوناتس بالصوص (4 قطع),Mini Donuts with Sauce (4 pcs),40 EGP,,4 قطع ميني دوناتس، صوص اختياري,4 Mini Donuts with Choice of Sauce
+,تريبل وافل,Triple Waffle,ميني دوناتس بالصوص (6 قطع),Mini Donuts with Sauce (6 pcs),50 EGP,,6 قطع ميني دوناتس، صوص اختياري,6 Mini Donuts with Choice of Sauce
+,تريبل وافل,Triple Waffle,ميني بان كيك (8 قطع),Mini Pancake (8 pcs),65 EGP,,8 قطع ميني بان كيك، صوص اختياري,8 Mini Pancakes with Choice of Sauce
+,تريبل وافل,Triple Waffle,عرض BOX TRIPLE,Offer: BOX TRIPLE,135 EGP,,بوكس تريبل المشكل للحلويات (وافل، دوناتس، بان كيك، براونيز),Assorted Triple Dessert Box
