@@ -6,7 +6,7 @@
 <style>
 :root{--bg:#0d0e0e;--panel:#171817;--copper:#c6602f;--cream:#f3eee7;--muted:#a7a19b}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,"Noto Sans Arabic",sans-serif}
-button,input,textarea{font:inherit}.hero{min-height:330px;display:flex;align-items:center;justify-content:center;text-align:center;padding:34px 18px;background:linear-gradient(90deg,rgba(8,8,8,.68),rgba(8,8,8,.88),rgba(8,8,8,.68)),url('assets/cover-background.png') center/cover;border-bottom:1px solid #9a4c29}
+button,input,textarea{font:inherit}.hero{min-height:310px;display:flex;align-items:center;justify-content:center;text-align:center;padding:34px 18px;background:linear-gradient(90deg,rgba(8,8,8,.68),rgba(8,8,8,.88),rgba(8,8,8,.68)),url('assets/cover-background.png') center/cover;border-bottom:1px solid #9a4c29}
 .topbar{position:sticky;top:0;z-index:5;background:#101110ed;backdrop-filter:blur(12px);border-bottom:1px solid #2a2927;padding:12px max(16px,calc((100% - 1120px)/2));display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
 .quick-icons{display:flex;flex-direction:column;gap:8px;margin:0 0 18px}
 .icon-btn{width:100%;border-radius:12px;border:1px solid #393735;background:var(--panel);color:var(--cream);display:flex;align-items:center;gap:12px;padding:11px 14px;cursor:pointer;text-decoration:none;transition:.2s;justify-content:flex-start}
@@ -19,7 +19,7 @@ main{max-width:1120px;margin:auto;padding:20px 16px 60px}.section-title{display:
 .categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.category{position:relative;overflow:hidden;min-height:175px;border:1px solid #70442f;border-radius:14px;background:linear-gradient(135deg,#2b1d17,#151413);cursor:pointer;text-align:left;padding:0;color:white}.category img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}.category:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.15),rgba(0,0,0,.85))}.category:hover img{transform:scale(1.05)}.category.active{outline:2px solid var(--copper)}.category .catlabel{position:absolute;z-index:1;right:16px;bottom:16px;left:16px;text-shadow:0 2px 10px #000}.catlabel b{display:block;color:#fff;font-size:17px}.catlabel small{display:block;color:#f0b18b;margin-top:5px;font-size:13px}
 .search{width:100%;margin:22px 0 6px;padding:14px 16px;border:1px solid #393735;border-radius:10px;background:#171817;color:#fff;outline:none}.search:focus{border-color:var(--copper)}
 .items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item{display:flex;gap:13px;align-items:center;background:var(--panel);border:1px solid #292a28;border-radius:12px;padding:14px;min-width:0}.info{min-width:0;flex:1}.name{display:flex;justify-content:space-between;gap:8px;align-items:start}.name h3{margin:0;font-size:16px}.price{white-space:nowrap;color:#f0a174;font-weight:bold}.secondary-name{font-size:13px;color:#d1c8c0;margin-top:5px}.desc,.ingredients{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}.ingredients{color:#d4a98e}
-.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #48423d;border-radius:12px}
+.empty{grid-column:1/-1;padding:28px;text-align:center;color:var(--muted);border:1px dashed #48423d;border-radius:12px}
 .reviews-wrap{margin-top:42px;padding-top:12px;border-top:1px solid #292929}.review-box{background:var(--panel);border:1px solid #292a28;border-radius:14px;padding:18px}.review-form{display:grid;gap:12px}.review-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.review-input{flex:1;min-width:200px;padding:12px 14px;border:1px solid #393735;border-radius:10px;background:#101110;color:#fff;outline:none}.review-input:focus{border-color:var(--copper)}.stars{display:flex;gap:4px;direction:ltr}.stars button{background:none;border:0;font-size:26px;line-height:1;cursor:pointer;color:#4f4944;padding:2px 4px}.stars button.on{color:#f0a174}.submit-btn{background:var(--copper);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:bold;cursor:pointer;width:max-content}.submit-btn:disabled{opacity:.6;cursor:not-allowed}.review-status{font-size:13px;color:#f0b18b}.reviews-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}.rev-card{background:var(--panel);border:1px solid #292a28;border-radius:12px;padding:14px}.rev-head{display:flex;justify-content:space-between;align-items:center;gap:8px}.rev-stars{color:#f0a174;letter-spacing:1px;font-size:14px}.rev-comment{margin:8px 0 6px;font-size:13px;line-height:1.6;color:#e3ddd6}.rev-date{font-size:11px;color:var(--muted)}
 .pay-modal[hidden]{display:none}.pay-modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}.pay-card{width:100%;max-width:340px;background:var(--panel);border:1px solid #70442f;border-radius:14px;padding:18px;display:grid;gap:12px}.pay-head{display:flex;justify-content:space-between;align-items:center}.pay-head button{background:none;border:0;color:var(--muted);font-size:18px;cursor:pointer}.pay-value{background:#101110;border:1px solid #393735;border-radius:10px;padding:12px;font-size:17px;font-weight:bold;color:#f0a174;text-align:center;direction:ltr;user-select:all}
 footer{text-align:center;padding:28px 16px;color:#817b75;border-top:1px solid #292929;font-size:12px}
@@ -55,7 +55,7 @@ footer{text-align:center;padding:28px 16px;color:#817b75;border-top:1px solid #2
 <div class="categories" id="categories"></div>
 <input id="search" class="search" type="search" placeholder="Search the menu…">
 <div class="section-title"><h2 id="menuTitle">Our Menu</h2><span id="itemsCount"></span></div>
-<div class="items" id="items"></div>
+<div class="items" id="items"><div class="empty">Loading menu…</div></div>
 
 <section class="reviews-wrap">
   <div class="section-title">
@@ -100,8 +100,26 @@ footer{text-align:center;padding:28px 16px;color:#817b75;border-top:1px solid #2
 </div>
 
 <script>
-const CSV_URL='https://docs.google.com/spreadsheets/d/e/2PACX-1vQRjhI1E0vZQEL1YqvgoEyeDofIQE7iw0wXDWNIsR4d5j3KCdHIDw7C_202dYMOKkKkuqFkTgCXKPT-/pub?gid=0&single=true&output=csv';
+const CSV_URLS=[
+  'https://docs.google.com/spreadsheets/d/e/2PACX-1vQRjhI1E0vZQEL1YqvgoEyeDofIQE7iw0wXDWNIsR4d5j3KCdHIDw7C_202dYMOKkKkuqFkTgCXKPT-/pub?gid=0&single=true&output=csv',
+  './menu.csv'
+];
 const REVIEWS_API='https://script.google.com/macros/s/AKfycbw3WnwnT3bqVfQh6QO5VTqhEGCpvI_BWYR4IBknBcGhGiLnbcADIWaHHh4hCc-cV7-n/exec';
 const FACEBOOK_URL='https://www.facebook.com/TriplrDrivrthru/';
 const VF_CASH_NUMBER='01007065690';
-const INSTAPAY_HANDLE='
+const INSTAPAY_HANDLE='01067094694';
+
+const CATEGORIES=[
+  ['Iced Coffee','القهوة المثلجة','assets/categories/iced-coffee.jpg'],
+  ['Milkshake','ميلك شيك','assets/categories/milkshake.jpg'],
+  ['Ice Cream','أيس كريم','assets/categories/ice-cream-extras.jpg'],
+  ['Mojito','موهيتو','assets/categories/mojito-mocktails.jpg'],
+  ['Smoothie','سموزي','assets/categories/smoothie.jpg'],
+  ['Fresh Juices','فريشات','assets/categories/fresh-juices.jpg'],
+  ['Cocktail','كوكتيل','assets/categories/cocktail.jpg'],
+  ['Frappe','فرابيه','assets/categories/frappe-blended.jpg'],
+  ['Hot Coffee','القهوة الساخنة','assets/categories/hot-coffee.jpg'],
+  ['Hot Drinks','المشروبات الساخنة','assets/categories/hot-drinks-tea.jpg'],
+  ['Plan (B)','بلان (B)','assets/categories/triple-signature.jpg'],
+  ['Soft Drinks','المشروبات الغازية','assets/categories/soft-drinks.jpg'],
+  ['Energy Drinks','مشروبات الطاقة','assets/categories/energy-drinks.jpg'],
