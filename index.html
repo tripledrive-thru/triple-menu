@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#101010"><title>TRIPLE | Digital Menu</title>
+<style>
+:root{--bg:#0d0e0e;--panel:#171817;--copper:#c6602f;--cream:#f3eee7;--muted:#a7a19b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font-family:Arial,"Noto Sans Arabic",sans-serif}
+button,input,textarea{font:inherit}
+.hero{min-height:310px;display:flex;align-items:center;justify-content:center;text-align:center;padding:34px 18px;background:linear-gradient(90deg,rgba(8,8,8,.68),rgba(8,8,8,.88),rgba(8,8,8,.68)),url('assets/cover-background.png') center/cover,linear-gradient(135deg,#2a1912,#101010);border-bottom:1px solid #9a4c29}
+.topbar{position:sticky;top:0;z-index:5;background:#101110ed;backdrop-filter:blur(12px);border-bottom:1px solid #2a2927;padding:12px max(16px,calc((100% - 1120px)/2));display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.quick-icons{display:flex;flex-direction:column;gap:8px;margin:0 0 18px}
+.icon-btn{width:100%;border-radius:12px;border:1px solid #393735;background:var(--panel);color:var(--cream);display:flex;align-items:center;gap:12px;padding:11px 14px;cursor:pointer;text-decoration:none;transition:.2s;justify-content:flex-start}
+.icon-btn:hover{border-color:var(--copper);color:#f0a174}
+.icon-badge{width:34px;height:34px;border-radius:50%;border:1px solid #51463f;background:#1b1b1a;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.icon-label{font-size:14px;font-weight:bold}
+.lang{display:flex;gap:6px}
+.lang button{border:1px solid #51463f;color:var(--cream);background:#1b1b1a;padding:8px 14px;border-radius:20px;cursor:pointer}
+.lang button.active{background:var(--copper);border-color:var(--copper);color:#fff}
+main{max-width:1120px;margin:auto;padding:20px 16px 60px}
+.section-title{display:flex;justify-content:space-between;align-items:end;gap:10px;margin:22px 0 16px}
+.section-title h2{margin:0;font-size:22px}.section-title span{color:var(--muted);font-size:12px}
+.categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.category{position:relative;overflow:hidden;min-height:165px;border:1px solid #70442f;border-radius:14px;background:linear-gradient(135deg,#2b1d17,#151413);cursor:pointer;text-align:left;padding:0;color:#fff}
+.category img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.category:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.15),rgba(0,0,0,.85))}
+.category:hover img{transform:scale(1.05)}
+.category.active{outline:2px solid var(--copper)}
+.catlabel{position:absolute;z-index:1;right:16px;bottom:16px;left:16px;text-shadow:0 2px 10px #000}
+.catlabel b{display:block;font-size:17px}.catlabel small{display:block;color:#f0b18b;margin-top:5px;font-size:13px}
+.search{width:100%;margin:22px 0 6px;padding:14px 16px;border:1px solid #393735;border-radius:10px;background:#171817;color:#fff;outline:none}
+.search:focus{border-color:var(--copper)}
+.items{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.item{background:var(--panel);border:1px solid #292a28;border-radius:12px;padding:14px}
+.name{display:flex;justify-content:space-between;gap:8px;align-items:start}
+.name h3{margin:0;font-size:16px}.price{white-space:nowrap;color:#f0a174;font-weight:bold}
+.sub{font-size:13px;color:#d1c8c0;margin-top:5px}
+.desc,.ing{font-size:12px;line-height:1.5;color:var(--muted);margin-top:6px}.ing{color:#d4a98e}
+.empty{grid-column:1/-1;padding:28px;text-align:center;color:var(--muted);border:1px dashed #48423d;border-radius:12px}
+.reviews-wrap{margin-top:42px;padding-top:12px;border-top:1px solid #292929}
+.review-box{background:var(--panel);border:1px solid #292a28;border-radius:14px;padding:18px}
+.review-form{display:grid;gap:12px}.review-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.review-input{flex:1;min-width:200px;padding:12px 14px;border:1px solid #393735;border-radius:10px;background:#101110;color:#fff;outline:none}
+.stars{display:flex;gap:4px;direction:ltr}.stars button{background:none;border:0;font-size:26px;cursor:pointer;color:#4f4944}.stars button.on{color:#f0a174}
+.submit-btn{background:var(--copper);color:#fff;border:0;border-radius:10px;padding:12px 20px;font-weight:bold;cursor:pointer;width:max-content}
+.reviews-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.rev-card{background:var(--panel);border:1px solid #292a28;border-radius:12px;padding:14px}
+.rev-head{display:flex;justify-content:space-between;gap:8px}.rev-stars{color:#f0a174}
+.rev-comment{margin:8px 0 6px;font-size:13px;color:#e3ddd6}.rev-date{font-size:11px;color:var(--muted)}
+.pay-modal[hidden]{display:none}.pay-modal{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
+.pay-card{width:100%;max-width:340px;background:var(--panel);border:1px solid #70442f;border-radius:14px;padding:18px;display:grid;gap:12px}
+.pay-head{display:flex;justify-content:space-between;align-items:center}.pay-head button{background:none;border:0;color:var(--muted);font-size:18px;cursor:pointer}
+.pay-value{background:#101110;border:1px solid #393735;border-radius:10px;padding:12px;font-size:17px;font-weight:bold;color:#f0a174;text-align:center;direction:ltr}
+footer{text-align:center;padding:28px 16px;color:#817b75;border-top:1px solid #292929;font-size:12px}
+[dir=rtl] .name,[dir=rtl] .rev-head{flex-direction:row-reverse}[dir=rtl] .catlabel{text-align:right}
+@media(max-width:700px){.categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.items,.reviews-list{grid-template-columns:1fr}}
+@media(max-width:390px){.categories{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="hero" aria-label="TRIPLE Cover"></header>
+<div class="topbar">
+  <strong style="letter-spacing:.12em;color:#d47a4c">TRIPLE MENU</strong>
+  <div class="lang">
+    <button id="enBtn" class="active" type="button">EN</button>
+    <button id="arBtn" type="button">عربي</button>
+  </div>
+</div>
+<main>
+  <div class="quick-icons">
+    <a id="fbLink" class="icon-btn" href="https://www.facebook.com/TriplrDrivrthru/" target="_blank" rel="noopener">
+      <span class="icon-badge">f</span><span id="fbLabel" class="icon-label">Facebook Page</span>
+    </a>
+    <button id="vfBtn" class="icon-btn" type="button">
+      <span class="icon-badge">VC</span><span id="vfLabel" class="icon-label">Vodafone Cash</span>
+    </button>
+    <button id="instapayBtn" class="icon-btn" type="button">
+      <span class="icon-badge">IP</span><span id="instaLabel" class="icon-label">InstaPay</span>
+    </button>
+  </div>
+
+  <div class="section-title"><h2 id="categoriesTitle">Explore Categories</h2><span id="countLabel"></span></div>
+  <div class="categories" id="categories"></div>
+
+  <input id="search" class="search" type="search" placeholder="Search the menu…">
+  <div class="section-title"><h2 id="menuTitle">Our Menu</h2><span id="itemsCount"></span></div>
+  <div class="items" id="items"></div>
+
+  <section class="reviews-wrap">
+    <div class="section-title"><h2 id="reviewsTitle">Customer Reviews</h2><span id="avgRating">★ 0.0 (0)</span></div>
+    <div class="review-box">
+      <form id="reviewForm" class="review-form">
+        <div class="review-row">
+          <input id="revName" class="review-input" type="text" maxlength="60" placeholder="Your name">
+          <div class="stars" id="starPicker">
+            <button type="button" data-v="1" class="on">★</button>
+            <button type="button" data-v="2" class="on">★</button>
+            <button type="button" data-v="3" class="on">★</button>
+            <button type="button" data-v="4" class="on">★</button>
+            <button type="button" data-v="5" class="on">★</button>
+          </div>
+        </div>
+        <textarea id="revComment" class="review-input" rows="3" maxlength="500" required placeholder="Share your feedback…"></textarea>
+        <div class="review-row">
+          <button id="revSubmit" class="submit-btn" type="submit">Submit Review</button>
+          <span id="revStatus" style="color:#f0b18b;font-size:13px"></span>
+        </div>
+      </form>
+    </div>
+    <div class="reviews-list" id="reviewsList"></div>
+  </section>
+</main>
+<footer>TRIPLE · DRIVE THRU</footer>
+
+<div id="payModal" class="pay-modal" hidden>
+  <div class="pay-card">
+    <div class="pay-head"><strong id="payTitle">Payment</strong><button id="payClose" type="button">✕</button></div>
+    <div id="payValue" class="pay-value"></div>
+    <div class="review-row"><button id="payCopy" class="submit-btn" type="button">Copy</button><span id="payMsg" style="color:#f0b18b;font-size:13px"></span></div>
+  </div>
+</div>
+
+<script>
+const REVIEWS_API='https://script.google.com/macros/s/AKfycbw3WnwnT3bqVfQh6QO5VTqhEGCpvI_BWYR4IBknBcGhGiLnbcADIWaHHh4hCc-cV7-n/exec';
+const FACEBOOK_URL='https://www.facebook.com/TriplrDrivrthru/';
+const VF_CASH_NUMBER='01007065690';
+const INSTAPAY_HANDLE='01067094694';
+
+const CATEGORIES=[
+  ['Iced Coffee','القهوة المثلجة','assets/categories/iced-coffee.jpg'],
+  ['Milkshake','ميلك شيك','assets/categories/milkshake.jpg'],
+  ['Ice Cream','أيس كريم','assets/categories/ice-cream-extras.jpg'],
+  ['Mojito','موهيتو','assets/categories/mojito-mocktails.jpg'],
+  ['Smoothie','سموزي','assets/categories/smoothie.jpg'],
+  ['Fresh Juices','فريشات','assets/categories/fresh-juices.jpg'],
+  ['Cocktail','كوكتيل','assets/categories/cocktail.jpg'],
+  ['Frappe','فرابيه','assets/categories/frappe-blended.jpg'],
+  ['Hot Coffee','القهوة الساخنة','assets/categories/hot-coffee.jpg'],
+  ['Hot Drinks','المشروبات الساخنة','assets/categories/hot-drinks-tea.jpg'],
+  ['Plan (B)','بلان (B)','assets/categories/triple-signature.jpg'],
+  ['Soft Drinks','المشروبات الغازية','assets/categories/soft-drinks.jpg'],
+  ['Energy Drinks','مشروبات الطاقة','assets/categories/energy-drinks.jpg'],
+  ['Add-ons','الإضافات','assets/categories/add-ons.jpg'],
+  ['Triple Waffle','تريبل وافل','assets/categories/triple-waffle.jpg']
+];
+
+const DATA=[
+  {cat:'Iced Coffee',en:'Iced Americano',ar:'أيس أمريكانو',price:'',ingEn:'Espresso, Cold Water, Ice',ingAr:'إسبريسو، ماء بارد، ثلج'},
+  {cat:'Iced Coffee',en:'Iced Latte',ar:'أيس لاتيه',price:'',ingEn:'Espresso, Milk, Ice',ingAr:'إسبريسو، لبن، ثلج'},
+  {cat:'Iced Coffee',en:'Iced Spanish Latte',ar:'أيس إسبانيش لاتيه',price:'',ingEn:'Espresso, Milk, Condensed Milk, Ice',ingAr:'إسبريسو، لبن، حليب مكثف محلى، ثلج'},
+  {cat:'Iced Coffee',en:'Iced Mocha',ar:'أيس موكا',price:'',ingEn:'Espresso, Milk, Chocolate Sauce, Ice',ingAr:'إسبريسو، لبن، صوص شوكولاتة، ثلج'},
+  {cat:'Iced Coffee',en:'Iced White Mocha',ar:'أيس وايت موكا',price:'',ingEn:'Espresso, Milk, White Chocolate Sauce, Ice',ingAr:'إسبريسو، لبن، صوص شوكولاتة بيضاء، ثلج'},
+  {cat:'Iced Coffee',en:'Iced Caramel Latte',ar:'أيس كراميل لاتيه',price:'',ingEn:'Espresso, Milk, Caramel Syrup, Ice',ingAr:'إسبريسو، لبن، سيرب كراميل، ثلج'},
+  {cat:'Iced Coffee',en:'Iced Cappuccino',ar:'أيس كابتشينو',price:'',ingEn:'Espresso, Cold Milk, Milk Foam, Ice',ingAr:'إسبريسو، لبن بارد، رغوة لبن، ثلج'},
+
+  {cat:'Milkshake',en:'Chocolate Milkshake',ar:'شوكولاتة',price:'',ingEn:'Milk, Chocolate Ice Cream, Chocolate Sauce',ingAr:'لبن، آيس كريم شوكولاتة، صوص شوكولاتة'},
+  {cat:'Milkshake',en:'Strawberry Milkshake',ar:'فراولة',price:'',ingEn:'Milk, Strawberry Ice Cream, Strawberry Sauce',ingAr:'لبن، آيس كريم فراولة، صوص فراولة'},
+  {cat:'Milkshake',en:'Vanilla Milkshake',ar:'فانيليا',price:'',ingEn:'Milk, Vanilla Ice Cream, Vanilla Syrup',ingAr:'لبن، آيس كريم فانيليا، سيرب فانيليا'},
+  {cat:'Milkshake',en:'Oreo Milkshake',ar:'أوريو',price:'',ingEn:'Milk, Oreo Biscuits, Vanilla Ice Cream',ingAr:'لبن، بسكويت أوريو، آيس كريم فانيليا'},
+  {cat:'Milkshake',en:'Lotus Milkshake',ar:'لوتس',price:'',ingEn:'Milk, Lotus Biscuits, Lotus Spread, Ice Cream',ingAr:'لبن، بسكويت لوتس، زبدة لوتس، آيس كريم'},
+  {cat:'Milkshake',en:'Kinder Milkshake',ar:'كيندر',price:'',ingEn:'Milk, Kinder Chocolate, Vanilla Ice Cream',ingAr:'لبن، شوكولاتة كيندر، آيس كريم فانيليا'},
+  {cat:'Milkshake',en:'Nutella Milkshake',ar:'نوتيلا',price:'',ingEn:'Milk, Nutella, Vanilla Ice Cream',ingAr:'لبن، نوتيلا، آيس كريم فانيليا'},
+  {cat:'Milkshake',en:'Mango Milkshake',ar:'مانجو',price:'',ingEn:'Milk, Mango, Vanilla Ice Cream',ingAr:'لبن، مانجو، آيس كريم فانيليا'},
+  {cat:'Milkshake',en:'KitKat Milkshake',ar:'كيت كات',price:'',ingEn:'Milk, KitKat Chocolate, Vanilla Ice Cream',ingAr:'لبن، شوكولاتة كيت كات، آيس كريم فانيليا'},
+  {cat:'Milkshake',en:'Banana Shake',ar:'بنانا شيك',price:'',ingEn:'Banana - Ice Cream - Caramel Sauce - Mango',ingAr:'موز - أيس كريم - صوص كراميل - مانجو'},
+
+  {cat:'Ice Cream',en:'Vanilla',ar:'فانيليا',price:'',notes:'Add fruit on any flavor +10',ingEn:'Vanilla Ice Cream',ingAr:'آيس كريم فانيليا'},
+  {cat:'Ice Cream',en:'Chocolate',ar:'شوكولاتة',price:'',notes:'Add fruit on any flavor +10',ingEn:'Chocolate Ice Cream',ingAr:'آيس كريم شوكولاتة'},
+  {cat:'Ice Cream',en:'Strawberry',ar:'فراولة',price:'',notes:'Add fruit on any flavor +10',ingEn:'Strawberry Ice Cream',ingAr:'آيس كريم فراولة'},
+  {cat:'Ice Cream',en:'Mango',ar:'مانجو',price:'',notes:'Add fruit on any flavor +10',ingEn:'Mango Ice Cream',ingAr:'آيس كريم مانجو'},
+  {cat:'Ice Cream',en:'Pistachio',ar:'فستق',price:'',notes:'Add fruit on any flavor +10',ingEn:'Pistachio Ice Cream',ingAr:'آيس كريم فستق'},
+  {cat:'Ice Cream',en:'Oreo',ar:'أوريو',price:'',notes:'Add fruit on any flavor +10',ingEn:'Vanilla Ice Cream, Oreo Biscuit Pieces',ingAr:'آيس كريم فانيليا، قطع بسكويت أوريو'},
+  {cat:'Ice Cream',en:'Coffee',ar:'قهوة',price:'',notes:'Add fruit on any flavor +10',ingEn:'Coffee Flavored Ice Cream',ingAr:'آيس كريم بنكهة القهوة'},
+  {cat:'Ice Cream',en:'Lotus',ar:'لوتس',price:'',notes:'Add fruit on any flavor +10',ingEn:'Vanilla Ice Cream, Lotus Biscuit & Spread',ingAr:'آيس كريم فانيليا، بسكويت وزبدة لوتس'},
+
+  {cat:'Mojito',en:'Classic Mojito',ar:'موهيتو كلاسيك',price:'',ingEn:'Lemon, Mint, Soda Water, Sugar, Ice',ingAr:'ليمون، نعناع، مياه صودا، سكر، ثلج'},
+  {cat:'Mojito',en:'Blue Mojito',ar:'موهيتو بلو',price:'',ingEn:'Lemon, Mint, Blue Curacao Syrup, Soda Water, Ice',ingAr:'ليمون، نعناع، سيرب بلو كوراكاو، صودا، ثلج'},
+  {cat:'Mojito',en:'Strawberry Mojito',ar:'موهيتو فراولة',price:'',ingEn:'Strawberries, Lemon, Mint, Soda Water, Ice',ingAr:'فراولة، ليمون، نعناع، صودا، ثلج'},
+  {cat:'Mojito',en:'Passion Fruit Mojito',ar:'موهيتو باشن فروت',price:'',ingEn:'Passion Fruit, Lemon, Mint, Soda Water, Ice',ingAr:'باشن فروت، ليمون، نعناع، صودا، ثلج'},
+  {cat:'Mojito',en:'Blue Lagoon',ar:'بلو لاجون',price:'',ingEn:'Blue Curacao Syrup, Lemon, Soda Water, Ice',ingAr:'سيرب بلو كوراكاو، ليمون، صودا، ثلج'},
+  {cat:'Mojito',en:'Sunrise',ar:'صن رايز',price:'',ingEn:'Orange Juice, Grenadine Syrup, Ice',ingAr:'عصير برتقال، سيرب جرينادين، ثلج'},
+  {cat:'Mojito',en:'Tropical Mix',ar:'تروبيكال ميكس',price:'',ingEn:'Pineapple Juice, Orange Juice, Mango, Ice',ingAr:'عصير أناناس، عصير برتقال، مانجو، ثلج'},
+  {cat:'Mojito',en:'Watermelon Cooler (Seasonal)',ar:'ووترميلون كولر (موسمي)',price:'',ingEn:'Watermelon, Lemon Juice, Mint, Ice',ingAr:'بطيخ، عصير ليمون، نعناع، ثلج'},
+  {cat:'Mojito',en:'Cherry Cola',ar:'شيري كولا',price:'',ingEn:'Cherry Syrup, Cola, Lemon, Ice',ingAr:'سيرب كرز، كولا، ليمون، ثلج'},
+
+  {cat:'Smoothie',en:'Mango Smoothie',ar:'مانجو',price:'',ingEn:'Fresh Mango, Ice, Sugar (Optional)',ingAr:'مانجو طبيعية، ثلج، سكر اختياري'},
+  {cat:'Smoothie',en:'Lemon Mint Smoothie',ar:'ليمون نعناع',price:'',ingEn:'Fresh Lemon, Mint, Ice, Sugar',ingAr:'ليمون طازج، نعناع، ثلج، سكر'},
+  {cat:'Smoothie',en:'Strawberry Smoothie',ar:'فراولة',price:'',ingEn:'Fresh Strawberry, Ice, Sugar (Optional)',ingAr:'فراولة طبيعية، ثلج، سكر اختياري'},
+  {cat:'Smoothie',en:'Watermelon Smoothie (Seasonal)',ar:'بطيخ (موسمي)',price:'',ingEn:'Fresh Watermelon, Ice, Sugar (Optional)',ingAr:'بطيخ طبيعي، ثلج، سكر اختياري'},
+  {cat:'Smoothie',en:'Kiwi Smoothie',ar:'كيوي',price:'',ingEn:'Fresh Kiwi, Ice, Sugar (Optional)',ingAr:'كيوي طازج، ثلج، سكر اختياري'},
+  {cat:'Smoothie',en:'Blueberry Smoothie',ar:'بلو بيري',price:'',ingEn:'Blueberry Puree, Ice, Water',ingAr:'بيوريه توت أزرق، ثلج، ماء'},
+  {cat:'Smoothie',en:'Mixed Berry Smoothie',ar:'ميكس بيري',price:'',ingEn:'Mixed Berry Puree, Ice, Water',ingAr:'بيوريه توت مشكل، ثلج، ماء'},
+
+  {cat:'Fresh Juices',en:'Orange',ar:'برتقال',price:'',ingEn:'Fresh Orange, Water (Optional)',ingAr:'برتقال طازج، ماء اختياري'},
+  {cat:'Fresh Juices',en:'Mango',ar:'مانجو',price:'',ingEn:'Fresh Mango, Water or Milk',ingAr:'مانجو طازجة، ماء أو لبن'},
+  {cat:'Fresh Juices',en:'Strawberry',ar:'فراولة',price:'',ingEn:'Milk, Strawberry Ice Cream, Strawberry Sauce',ingAr:'لبن، آيس كريم فراولة، صوص فراولة'},
+  {cat:'Fresh Juices',en:'Guava',ar:'جوافة',price:'',ingEn:'Fresh Guava, Water, Sugar (Optional)',ingAr:'جوافة طازجة، ماء، سكر اختياري'},
+  {cat:'Fresh Juices',en:'Lemon',ar:'ليمون',price:'',ingEn:'Fresh Lemon, Water, Sugar',ingAr:'ليمون طازج، ماء، سكر'},
+  {cat:'Fresh Juices',en:'Watermelon',ar:'بطيخ',price:'',ingEn:'Fresh Watermelon',ingAr:'بطيخ طازج'},
+  {cat:'Fresh Juices',en:'Kiwi',ar:'كيوي',price:'',ingEn:'Fresh Kiwi, Water, Sugar (Optional)',ingAr:'كيوي طازج، ماء، سكر اختياري'},
+  {cat:'Fresh Juices',en:'Pomegranate',ar:'رمان',price:'',ingEn:'Fresh Pomegranate',ingAr:'رمان طازج'},
+  {cat:'Fresh Juices',en:'Banana with Milk',ar:'موز باللبن',price:'',ingEn:'Banana, Milk, Sugar (Optional)',ingAr:'موز، لبن، سكر اختياري'},
+  {cat:'Fresh Juices',en:'Lemon Mint',ar:'ليمون نعناع',price:'',ingEn:'Fresh Lemon, Mint Leaves, Water, Sugar',ingAr:'ليمون طازج، أوراق نعناع، ماء، سكر'},
+  {cat:'Fresh Juices',en:'Hibiscus / Karkadeh',ar:'عناب',price:'',ingEn:'Natural Hibiscus Flowers, Cold Water, Sugar',ingAr:'زهور كركديه طبيعية، ماء بارد، سكر'},
+  {cat:'Fresh Juices',en:'Cantaloupe',ar:'كنتالوب',price:'',ingEn:'Fresh Cantaloupe, Water, Sugar (Optional)',ingAr:'كنتالوب طازج، ماء، سكر اختياري'},
+  {cat:'Fresh Juices',en:'Dates with Milk',ar:'بلح باللبن',price:'',ingEn:'Fresh Dates, Milk, Sugar (Optional)',ingAr:'بلح رطب، لبن، سكر اختياري'},
+  {cat:'Fresh Juices',en:'Guava Mint',ar:'جوافة نعناع',price:'',ingEn:'Fresh Guava, Mint Leaves, Water, Sugar',ingAr:'جوافة طازجة، أوراق نعناع، ماء، سكر'},
+  {cat:'Fresh Juices',en:'French Lemon',ar:'ليمون فرنساوي',price:'',ingEn:'Fresh Lemon, Mint, Milk or Water, Sugar',ingAr:'ليمون طازج، نعناع، لبن أو ماء، سكر'},
+
+  {cat:'Cocktail',en:'Florida',ar:'فلوريدا',price:'',ingEn:'Mango Juice, Strawberry Juice, Guava Juice, Fruit Pieces',ingAr:'عصير مانجو، عصير فراولة، عصير جوافة، قطع فواكه'},
+  {cat:'Cocktail',en:'Kiwi Mango',ar:'كيوي مانجو',price:'',ingEn:'Fresh Kiwi, Fresh Mango, Sugar (Optional)',ingAr:'كيوي طازج، مانجو طازجة، سكر اختياري'},
+  {cat:'Cocktail',en:'Plum Mango',ar:'برقوق مانجو',price:'',ingEn:'Fresh Plum, Fresh Mango, Sugar (Optional)',ingAr:'برقوق طازج، مانجو طازجة، سكر اختياري'},
+  {cat:'Cocktail',en:'Avocado',ar:'أفوكادو',price:'',ingEn:'Fresh Avocado, Milk, Honey, Nuts (Optional)',ingAr:'أفوكادو طازج، لبن، عسل، مكسرات اختيارية'},
+  {cat:'Cocktail',en:'Triple Mix',ar:'ميكس تريبل',price:'',ingEn:'Special Triple Fruit Mix, Honey, Fruit Pieces',ingAr:'مزيج فواكه تريبل الخاص، عسل، قطع فواكه'},
+
+  {cat:'Frappe',en:'Frappe',ar:'فرابيه',price:'',ingEn:'Coffee, Milk, Ice, Frappe Mix',ingAr:'قهوة، لبن، ثلج، خليط فرابيه'},
+  {cat:'Frappe',en:'Caramel Frappe',ar:'فرابيه كراميل',price:'',ingEn:'Coffee, Milk, Caramel Sauce, Ice, Frappe Mix',ingAr:'قهوة، لبن، صوص كراميل، ثلج، خليط فرابيه'},
+  {cat:'Frappe',en:'Mocha Frappe',ar:'فرابيه موكا',price:'',ingEn:'Coffee, Milk, Chocolate Sauce, Ice, Frappe Mix',ingAr:'قهوة، لبن، صوص شوكولاتة، ثلج، خليط فرابيه'},
+  {cat:'Frappe',en:'Vanilla Frappe',ar:'فرابيه فانيليا',price:'',ingEn:'Milk, Vanilla Syrup, Ice, Frappe Mix',ingAr:'لبن، سيرب فانيليا، ثلج، خليط فرابيه'},
+  {cat:'Frappe',en:'Oreo Frappe',ar:'فرابيه أوريو',price:'',ingEn:'Milk, Oreo Biscuits, Ice Cream, Ice',ingAr:'لبن، بسكويت أوريو، آيس كريم، ثلج'},
+  {cat:'Frappe',en:'Lotus Frappe',ar:'فرابيه لوتس',price:'',ingEn:'Milk, Lotus Biscuits, Lotus Spread, Ice Cream, Ice',ingAr:'لبن، بسكويت لوتس، زبدة لوتس، آيس كريم، ثلج'},
+  {cat:'Frappe',en:'Chocolate Frappe',ar:'فرابيه شوكولاتة',price:'',ingEn:'Milk, Chocolate Sauce, Ice Cream, Ice',ingAr:'لبن، صوص شوكولاتة، آيس كريم، ثلج'},
+  {cat:'Frappe',en:'Pistachio Frappe',ar:'فرابيه بستاشيو',price:'',ingEn:'Milk, Pistachio Sauce, Ice Cream, Ice, Frappe Mix',ingAr:'لبن، صوص بستاشيو، آيس كريم، ثلج، خليط فرابيه'},
+
+  {cat:'Hot Coffee',en:'Turkish Coffee Plain',ar:'قهوة تركي سادة',price:'',ingEn:'Finely Ground Coffee, Water, Sugar (Optional)',ingAr:'قهوة تركي مطحونة ناعم، ماء، سكر اختياري'},
+  {cat:'Hot Coffee',en:'Turkish Coffee Spiced',ar:'قهوة تركي محوجة',price:'',ingEn:'Spiced Turkish Coffee, Water, Sugar (Optional)',ingAr:'قهوة تركي محوجة، ماء، سكر اختياري'},
+  {cat:'Hot Coffee',en:'French Coffee',ar:'قهوة فرنساوي',price:'',ingEn:'Ground Coffee, Milk, Water, Sugar (Optional)',ingAr:'قهوة مطحونة، لبن، ماء، سكر اختياري'},
+  {cat:'Hot Coffee',en:'Hazelnut Coffee',ar:'قهوة بندق',price:'',ingEn:'Ground Coffee, Hazelnut Flavor, Milk, Sugar (Optional)',ingAr:'قهوة مطحونة، نكهة بندق، لبن، سكر اختياري'},
+  {cat:'Hot Coffee',en:'Caramel Coffee',ar:'قهوة كراميل',price:'',ingEn:'Ground Coffee, Caramel Flavor, Milk, Sugar (Optional)',ingAr:'قهوة مطحونة، نكهة كراميل، لبن، سكر اختياري'},
+  {cat:'Hot Coffee',en:'Coffee Mix',ar:'كوفي ميكس',price:'',ingEn:'Coffee Mix, Hot Water',ingAr:'كوفي ميكس، ماء ساخن'},
+  {cat:'Hot Coffee',en:'Nescafe',ar:'نسكافيه',price:'',ingEn:'Instant Coffee, Hot Water (or Milk)',ingAr:'قهوة سريعة الذوبان، ماء ساخن أو لبن'},
+  {cat:'Hot Coffee',en:'Espresso',ar:'إسبريسو',price:'',ingEn:'Ground Coffee, Water',ingAr:'قهوة مطحونة، ماء'},
+  {cat:'Hot Coffee',en:'Double Espresso',ar:'دوبل إسبريسو',price:'',ingEn:'Double Ground Coffee, Water',ingAr:'دبل شوت إسبريسو، ماء'},
+  {cat:'Hot Coffee',en:'Ristretto',ar:'ريستريتو',price:'',ingEn:'Finely Ground Coffee, Water',ingAr:'قهوة مطحونة ناعم، ماء'},
+  {cat:'Hot Coffee',en:'Cafe Latte',ar:'كافيه لاتيه',price:'',ingEn:'Espresso, Steamed Milk, Milk Foam',ingAr:'إسبريسو، لبن مبخر، رغوة لبن'},
+  {cat:'Hot Coffee',en:'Flat White',ar:'فلات وايت',price:'',ingEn:'Espresso, Microfoam Milk',ingAr:'إسبريسو، لبن برغوة ناعمة'},
+  {cat:'Hot Coffee',en:'Cortado',ar:'كورتادو',price:'',ingEn:'Espresso, Warm Milk',ingAr:'إسبريسو، لبن دافئ'},
+  {cat:'Hot Coffee',en:'Mocha',ar:'موكا',price:'',ingEn:'Espresso, Milk, Chocolate Sauce',ingAr:'إسبريسو، لبن، صوص شوكولاتة'},
+  {cat:'Hot Coffee',en:'Caramel Macchiato',ar:'كراميل ميكاتو',price:'',ingEn:'Espresso, Milk, Vanilla Syrup, Caramel Sauce',ingAr:'إسبريسو، لبن، سيرب فانيليا، صوص كراميل'},
+  {cat:'Hot Coffee',en:'Double Caramel Macchiato',ar:'كراميل ميكاتو دوبل',price:'',ingEn:'Double Espresso Shot, Milk, Vanilla Syrup, Caramel Sauce',ingAr:'دبل شوت إسبريسو، لبن، سيرب فانيليا، صوص كراميل'},
+
+  {cat:'Hot Drinks',en:'Tea',ar:'شاي',price:'',ingEn:'Black Tea Leaves, Water',ingAr:'أوراق شاي أسود، ماء'},
+  {cat:'Hot Drinks',en:'Tea Bag',ar:'شاي فتلة',price:'',ingEn:'Black Tea Bag, Hot Water',ingAr:'كيس شاي أسود، ماء ساخن'},
+  {cat:'Hot Drinks',en:'Milk Tea',ar:'شاي حليب',price:'',ingEn:'Black Tea, Hot Milk, Water',ingAr:'شاي أسود، لبن ساخن، ماء'},
+  {cat:'Hot Drinks',en:'Green Tea',ar:'شاي أخضر',price:'',ingEn:'Green Tea Leaves, Water',ingAr:'أوراق شاي أخضر، ماء'},
+  {cat:'Hot Drinks',en:'Anise',ar:'ينسون',price:'',ingEn:'Anise Seeds, Water',ingAr:'بذور يانسون، ماء'},
+  {cat:'Hot Drinks',en:'Hibiscus',ar:'كركديه',price:'',ingEn:'Hibiscus Flowers, Water, Sugar (Optional)',ingAr:'زهور كركديه، ماء، سكر اختياري'},
+  {cat:'Hot Drinks',en:'Ginger',ar:'زنجبيل',price:'',ingEn:'Fresh Ginger, Water, Honey (Optional)',ingAr:'زنجبيل طازج، ماء، عسل اختياري'},
+  {cat:'Hot Drinks',en:'Ginger Lemon',ar:'زنجبيل ليمون',price:'',ingEn:'Fresh Ginger, Lemon, Hot Water, Honey (Optional)',ingAr:'زنجبيل طازج، ليمون، ماء ساخن، عسل اختياري'},
+  {cat:'Hot Drinks',en:'Pharmacy (Herbal Capsule)',ar:'صيدلية (كبسولة الأعشاب)',price:'',ingEn:'Natural Herbal Blend, Lemon, Honey (Optional)',ingAr:'مزيج أعشاب طبيعية دافئة، ليمون، عسل اختياري'},
+  {cat:'Hot Drinks',en:'Hot Lemon',ar:'ليمون سخن',price:'',ingEn:'Fresh Lemon, Hot Water, Sugar or Honey (Optional)',ingAr:'ليمون طازج، ماء ساخن، سكر أو عسل اختياري'},
+  {cat:'Hot Drinks',en:'Cinnamon',ar:'قرفة سادة',price:'',ingEn:'Cinnamon Sticks, Water, Sugar (Optional)',ingAr:'أعواد قرفة، ماء، سكر اختياري'},
+  {cat:'Hot Drinks',en:'Cinnamon Milk',ar:'قرفة حليب',price:'',ingEn:'Cinnamon Sticks, Hot Milk, Sugar (Optional)',ingAr:'أعواد قرفة، لبن ساخن، سكر اختياري'},
+  {cat:'Hot Drinks',en:'Fenugreek',ar:'حلبة سادة',price:'',ingEn:'Fenugreek Seeds, Hot Water, Sugar (Optional)',ingAr:'بذور حلبة، ماء ساخن، سكر اختياري'},
+  {cat:'Hot Drinks',en:'Fenugreek Milk',ar:'حلبة حليب',price:'',ingEn:'Fenugreek Seeds, Hot Milk, Sugar (Optional)',ingAr:'بذور حلبة، لبن ساخن، سكر اختياري'},
+  {cat:'Hot Drinks',en:'Homos',ar:'حمص',price:'',ingEn:'Chickpeas, Tomato, Cumin, Lemon, Spices',ingAr:'حمص شام، طماطم، كمون، ليمون، توابل'},
+  {cat:'Hot Drinks',en:'Hot Chocolate',ar:'هوت شوكليت',price:'',ingEn:'Milk, Cocoa, Chocolate',ingAr:'لبن، كاكاو، شوكولاتة'},
+  {cat:'Hot Drinks',en:'White Hot Chocolate',ar:'وايت هوت شوكليت',price:'',ingEn:'Milk, White Chocolate',ingAr:'لبن، شوكولاتة بيضاء'},
+  {cat:'Hot Drinks',en:'Matcha Latte',ar:'ماتشا لاتيه',price:'',ingEn:'Matcha Powder, Milk, Water',ingAr:'بودرة ماتشا، لبن، ماء'},
+  {cat:'Hot Drinks',en:'Chai Latte',ar:'تشاي لاتيه',price:'',ingEn:'Black Tea, Milk, Chai Spices, Sugar',ingAr:'شاي أسود، لبن، توابل تشاي، سكر'},
+  {cat:'Hot Drinks',en:'White Mocha',ar:'وايت موكا',price:'',ingEn:'Espresso, Steamed Milk, White Chocolate Sauce',ingAr:'إسبريسو، لبن مبخر، صوص شوكولاتة بيضاء'},
+  {cat:'Hot Drinks',en:'Sahlab Plain',ar:'سحلب سادة',price:'',ingEn:'Milk, Sahlab Powder, Sugar, Nuts (Optional)',ingAr:'لبن، بودرة سحلب، سكر، مكسرات اختيارية'},
+  {cat:'Hot Drinks',en:'Chocolate Sahlab',ar:'سحلب شوكولاتة',price:'',ingEn:'Milk, Sahlab Powder, Chocolate, Sugar',ingAr:'لبن، بودرة سحلب، شوكولاتة، سكر'},
+  {cat:'Hot Drinks',en:'Fruit Sahlab',ar:'سحلب فواكه',price:'',ingEn:'Milk, Sahlab Powder, Fresh Fruit Pieces, Sugar',ingAr:'لبن، بودرة سحلب، قطع فواكه طازجة، سكر'},
+  {cat:'Hot Drinks',en:'Nuts Sahlab',ar:'سحلب مكسرات',price:'',ingEn:'Milk, Sahlab Powder, Mixed Nuts, Sugar',ingAr:'لبن، بودرة سحلب، مكسرات مشكلة، سكر'},
+  {cat:'Hot Drinks',en:'Pistachio Latte',ar:'بستاشيو لاتيه',price:'',ingEn:'Espresso, Steamed Milk, Pistachio Sauce',ingAr:'إسبريسو، لبن مبخر، صوص بستاشيو'},
+  {cat:'Hot Drinks',en:'Hot Cider',ar:'هوت سيدر',price:'',ingEn:'Hot Apple Juice, Cinnamon, Cloves',ingAr:'عصير تفاح ساخن، قرفة، قرنفل'},
+
+  {cat:'Plan (B)',en:'Triple Signature Latte',ar:'تريبل سيجنتشر لاتيه',price:'',ingEn:'Espresso, Milk, Signature Syrup',ingAr:'إسبريسو، لبن، سيرب سيجنتشر'},
+  {cat:'Plan (B)',en:'Golden Caramel',ar:'جولدن كراميل',price:'',ingEn:'Espresso, Milk, Caramel Sauce',ingAr:'إسبريسو، لبن، صوص كراميل'},
+  {cat:'Plan (B)',en:'Triple Berry Cooler',ar:'تريبل بيري كولر',price:'',ingEn:'Mixed Berries, Lemon, Soda Water, Ice',ingAr:'توت مشكل، ليمون، صودا، ثلج'},
+  {cat:'Plan (B)',en:'Sunset Passion',ar:'صن ست باشن',price:'',ingEn:'Passion Fruit, Orange Juice, Grenadine, Ice',ingAr:'باشن فروت، عصير برتقال، جرينادين، ثلج'},
+  {cat:'Plan (B)',en:'Velvet Mocha',ar:'فيلفيت موكا',price:'',ingEn:'Espresso, Milk, Chocolate Sauce',ingAr:'إسبريسو، لبن، صوص شوكولاتة'},
+  {cat:'Plan (B)',en:'Tropical Triple',ar:'تروبيكال تريبل',price:'',ingEn:'Mango, Pineapple, Orange Juice, Ice',ingAr:'مانجو، أناناس، عصير برتقال، ثلج'},
+
+  {cat:'Soft Drinks',en:'Cola',ar:'كولا',price:'',ingEn:'Chilled Cola Soft Drink',ingAr:'مشروب غازي كولا بارد'},
+  {cat:'Soft Drinks',en:'Pepsi',ar:'بيبسي',price:'',ingEn:'Chilled Pepsi Soft Drink',ingAr:'مشروب غازي بيبسي بارد'},
+  {cat:'Soft Drinks',en:'7Up',ar:'سفن',price:'',ingEn:'Chilled Lemon-Lime Soft Drink',ingAr:'مشروب غازي ليمون بارد'},
+  {cat:'Soft Drinks',en:'Mountain Dew',ar:'ديو',price:'',ingEn:'Chilled Mountain Dew Soft Drink',ingAr:'مشروب غازي ماونتن ديو بارد'},
+  {cat:'Soft Drinks',en:'Mirinda',ar:'ميريندا',price:'',ingEn:'Chilled Orange Soft Drink',ingAr:'مشروب غازي برتقال بارد'},
+  {cat:'Soft Drinks',en:'V7',ar:'في سفن',price:'',ingEn:'Chilled V7 Soft Drink',ingAr:'مشروب غازي V7 بارد'},
+  {cat:'Soft Drinks',en:'V Cola',ar:'في كولا',price:'',ingEn:'Chilled V Cola Soft Drink',ingAr:'مشروب غازي V Cola بارد'},
+  {cat:'Soft Drinks',en:'Fayrouz',ar:'فيروز',price:'',ingEn:'Chilled Flavored Malt Drink',ingAr:'مشروب شعير بنكهات بارد'},
+  {cat:'Soft Drinks',en:'Moussy',ar:'موسى',price:'',ingEn:'Chilled Moussy Malt Drink',ingAr:'مشروب شعير موسى بارد'},
+  {cat:'Soft Drinks',en:'Diet Cola',ar:'كولا دايت',price:'',ingEn:'Sugar-Free Cola Soft Drink',ingAr:'مشروب غازي كولا خالٍ من السكر'},
+  {cat:'Soft Drinks',en:'Diet Pepsi',ar:'بيبسي دايت',price:'',ingEn:'Sugar-Free Pepsi Soft Drink',ingAr:'مشروب غازي بيبسي خالٍ من السكر'},
+
+  {cat:'Energy Drinks',en:'Red Bull',ar:'ريدبول',price:'',ingEn:'Chilled Red Bull Energy Drink',ingAr:'مشروب طاقة ريدبول بارد'},
+  {cat:'Energy Drinks',en:'Twist',ar:'تويست',price:'',ingEn:'Chilled Twist Energy Drink',ingAr:'مشروب طاقة تويست بارد'},
+  {cat:'Energy Drinks',en:'Gorilla',ar:'غوريلا',price:'',ingEn:'Chilled Gorilla Energy Drink',ingAr:'مشروب طاقة غوريلا بارد'},
+
+  {cat:'Add-ons',en:'Espresso Shot',ar:'شوت إسبريسو',price:'',ingEn:'Espresso Coffee',ingAr:'شوت إسبريسو'},
+  {cat:'Add-ons',en:'Flavor',ar:'فلافر',price:'',ingEn:'Selected Flavour Syrup',ingAr:'سيرب النكهة المختارة'},
+  {cat:'Add-ons',en:'Extra Sauce',ar:'صوص إضافي',price:'',ingEn:'Selected Sauce',ingAr:'الصوص المختار'},
+
+  {cat:'Triple Waffle',en:'Waffle',ar:'وافل',price:'40',ingEn:'Fresh Waffle Batter, 1 Choice of Sauce',ingAr:'عجينة وافل طازجة، صوص واحد اختياري'},
+  {cat:'Triple Waffle',en:'Mix Waffle',ar:'وافل ميكس',price:'45',ingEn:'Fresh Waffle Batter, Mixed Sauces',ingAr:'عجينة وافل طازجة، ميكس صوصات'},
+  {cat:'Triple Waffle',en:'Waffle Bomb',ar:'قنبلة وافل',price:'60',ingEn:'Stuffed Waffle, Mixed Sauces, Fruits, Ice Cream',ingAr:'وافل محشي، ميكس صوصات، قطع فواكه، آيس كريم'},
+  {cat:'Triple Waffle',en:'Brownies',ar:'براونيز',price:'60',ingEn:'Rich Chocolate Brownie, Chocolate Sauce',ingAr:'قطعة كيك شوكولاتة براونيز غنية، صوص شوكولاتة'},
+  {cat:'Triple Waffle',en:'Brownies with Ice Cream',ar:'براونيز أيس كريم',price:'75',ingEn:'Warm Brownie, Vanilla Ice Cream Scoop, Sauce',ingAr:'قطعة براونيز دافئة، بولة آيس كريم فانيليا، صوص'},
+  {cat:'Triple Waffle',en:'Plain Cupcake',ar:'كب كيك سادة',price:'40',ingEn:'Fresh Sponge Cupcake',ingAr:'كب كيك إسفنجي طازج'},
+  {cat:'Triple Waffle',en:'Cupcake with Sauce',ar:'كب كيك بالصوص',price:'45',ingEn:'Fresh Sponge Cupcake, 1 Choice of Sauce',ingAr:'كب كيك إسفنجي، صوص واحد اختياري'},
+  {cat:'Triple Waffle',en:'Cupcake with 2 Sauces',ar:'كب كيك صوصين',price:'50',ingEn:'Fresh Sponge Cupcake, 2 Choices of Sauce',ingAr:'كب كيك إسفنجي، نوعين صوص اختياري'},
+  {cat:'Triple Waffle',en:'Despacito',ar:'ديسباسيتو',price:'75',ingEn:'Chocolate Cake Soaked in Mousse & Sauce',ingAr:'كيك شوكولاتة غارق في موس الشوكولاتة والصوص'},
+  {cat:'Triple Waffle',en:'Molten Cake',ar:'مولتن كيك',price:'150',ingEn:'Warm Chocolate Lava Cake',ingAr:'كيك شوكولاتة محشو شوكولاتة سائلة دافئة'},
+  {cat:'Triple Waffle',en:'Nutella Tajine',ar:'طاجن نوتيلا',price:'150',ingEn:'Chocolate Cake Tajine Topped with Nutella',ingAr:'طاجن كيك شوكولاتة مغطى بطبقة غنية من النوتيلا'},
+  {cat:'Triple Waffle',en:'Mini Donuts with Sauce (4 pcs)',ar:'ميني دوناتس بالصوص (4 قطع)',price:'40',ingEn:'4 Mini Donuts with Choice of Sauce',ingAr:'4 قطع ميني دوناتس، صوص اختياري'},
+  {cat:'Triple Waffle',en:'Mini Donuts with Sauce (6 pcs)',ar:'ميني دوناتس بالصوص (6 قطع)',price:'50',ingEn:'6 Mini Donuts with Choice of Sauce',ingAr:'6 قطع ميني دوناتس، صوص اختياري'},
+  {cat:'Triple Waffle',en:'Mini Pancake (8 pcs)',ar:'ميني بان كيك (8 قطع)',price:'65',ingEn:'8 Mini Pancakes with Choice of Sauce',ingAr:'8 قطع ميني بان كيك، صوص اختياري'},
+  {cat:'Triple Waffle',en:'Offer: BOX TRIPLE',ar:'عرض BOX TRIPLE',price:'135',ingEn:'Assorted Triple Dessert Box',ingAr:'بوكس تريبل المشكل للحلويات'}
+];
+
+let reviews=[],lang='en',selectedCategory='',selectedRating=5,currentPayText='';
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+
+function drawCategories(){
+  document.getElementById('categories').innerHTML=CATEGORIES.map(([en,ar,img])=>{
+    const count=DATA.filter(x=>x.cat===en).length;
+    const title=lang==='ar'?ar:en;
+    const sub=lang==='ar'?`${count} صنف · اضغط للعرض ↗`:`${count} items · Tap to view ↗`;
+    return `<button class="category ${selectedCategory===en?'active':''}" data-cat="${esc(en)}" type="button">
+      <img src="${esc(img)}" alt="${esc(title)}" loading="lazy" onerror="this.remove()">
+      <span class="catlabel"><b>${esc(title)}</b><small>${esc(sub)}</small></span>
+    </button>`;
+  }).join('');
+  document.querySelectorAll('.category').forEach(b=>{
+    b.onclick=()=>{
+      selectedCategory=selectedCategory===b.dataset.cat?'':b.dataset.cat;
+      drawCategories();drawItems();
+      document.getElementById('menuTitle').scrollIntoView({behavior:'smooth',block:'start'});
+    };
+  });
+}
+
+function drawItems(){
+  const term=document.getElementById('search').value.trim().toLowerCase();
+  const list=DATA.filter(x=>(!selectedCategory||x.cat===selectedCategory)&&(!term||[x.en,x.ar,x.notes,x.ingEn,x.ingAr,x.cat].join(' ').toLowerCase().includes(term)));
+  const active=CATEGORIES.find(c=>c[0]===selectedCategory);
+  document.getElementById('menuTitle').textContent=active?(lang==='ar'?active[1]:active[0]):(lang==='ar'?'المنيو':'Our Menu');
+  document.getElementById('itemsCount').textContent=list.length+(lang==='ar'?' صنف':' items');
+  document.getElementById('items').innerHTML=list.length?list.map(x=>{
+    const main=lang==='ar'?x.ar:x.en;
+    const sub=lang==='ar'?x.en:x.ar;
+    const ing=lang==='ar'?x.ingAr:x.ingEn;
+    const price=x.price?esc(x.price)+' EGP':(lang==='ar'?'السعر قريبًا':'Price soon');
+    return `<article class="item">
+      <div class="name"><h3>${esc(main)}</h3><span class="price">${price}</span></div>
+      ${sub?`<div class="sub">${esc(sub)}</div>`:''}
+      ${x.notes?`<div class="desc">${esc(x.notes)}</div>`:''}
+      ${ing?`<div class="ing">${lang==='ar'?'المكونات: ':'Ingredients: '}${esc(ing)}</div>`:''}
+    </article>`;
+  }).join(''):`<div class="empty">${lang==='ar'?'لا توجد أصناف مطابقة':'No matching items'}</div>`;
+}
+
+function drawStars(){document.querySelectorAll('#starPicker button').forEach(b=>b.classList.toggle('on',Number(b.dataset.v)<=selectedRating))}
+function drawReviews(){
+  const avg=reviews.length?(reviews.reduce((a,b)=>a+Number(b.rating||5),0)/reviews.length).toFixed(1):'0.0';
+  document.getElementById('avgRating').textContent=`★ ${avg} (${reviews.length})`;
+  document.getElementById('reviewsList').innerHTML=reviews.length?reviews.map(r=>{
+    const n=Math.min(5,Math.max(1,Number(r.rating)||5));
+    return `<article class="rev-card"><div class="rev-head"><strong>${esc(r.name)}</strong><span class="rev-stars">${'★'.repeat(n)}${'☆'.repeat(5-n)}</span></div><div class="rev-comment">${esc(r.comment)}</div><div class="rev-date">${esc(r.date||'')}</div></article>`;
+  }).join(''):`<div class="empty">${lang==='ar'?'لا توجد تقييمات بعد.':'No reviews yet.'}</div>`;
+}
+
+function setLang(l){
+  lang=l;
+  document.documentElement.lang=l;
+  document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  document.getElementById('enBtn').classList.toggle('active',l==='en');
+  document.getElementById('arBtn').classList.toggle('active',l==='ar');
+  document.getElementById('fbLabel').textContent=l==='ar'?'صفحة فيسبوك':'Facebook Page';
+  document.getElementById('vfLabel').textContent=l==='ar'?'فودافون كاش':'Vodafone Cash';
+  document.getElementById('instaLabel').textContent=l==='ar'?'إنستاباي':'InstaPay';
+  document.getElementById('categoriesTitle').textContent=l==='ar'?'الأقسام الرئيسية':'Explore Categories';
+  document.getElementById('countLabel').textContent=l==='ar'?CATEGORIES.length+' قسم':CATEGORIES.length+' categories';
+  document.getElementById('search').placeholder=l==='ar'?'ابحث في المنيو…':'Search the menu…';
+  document.getElementById('reviewsTitle').textContent=l==='ar'?'آراء العملاء وتقييم المكان':'Customer Reviews';
+  document.getElementById('revName').placeholder=l==='ar'?'اسمك':'Your name';
+  document.getElementById('revComment').placeholder=l==='ar'?'اكتب رأيك…':'Share your feedback…';
+  document.getElementById('revSubmit').textContent=l==='ar'?'إرسال التقييم':'Submit Review';
+  drawCategories();drawItems();drawReviews();
+}
+
+async function loadReviews(){
+  try{const res=await fetch(REVIEWS_API);if(res.ok){reviews=await res.json();drawReviews();}}catch(e){drawReviews();}
+}
+
+function openPayModal(title,value){
+  currentPayText=value;
+  document.getElementById('payTitle').textContent=title;
+  document.getElementById('payValue').textContent=value;
+  document.getElementById('payMsg').textContent='';
+  document.getElementById('payCopy').textContent=lang==='ar'?'نسخ':'Copy';
+  document.getElementById('payModal').hidden=false;
+}
+document.getElementById('fbLink').href=FACEBOOK_URL;
+document.getElementById('vfBtn').onclick=()=>openPayModal(lang==='ar'?'فودافون كاش':'Vodafone Cash',VF_CASH_NUMBER);
+document.getElementById('instapayBtn').onclick=()=>openPayModal('InstaPay',INSTAPAY_HANDLE);
+document.getElementById('payClose').onclick=()=>{document.getElementById('payModal').hidden=true};
+document.getElementById('payModal').onclick=e=>{if(e.target.id==='payModal')e.currentTarget.hidden=true};
+document.getElementById('payCopy').onclick=async()=>{
+  try{await navigator.clipboard.writeText(currentPayText);document.getElementById('payMsg').textContent=lang==='ar'?'تم النسخ!':'Copied!';}
+  catch{document.getElementById('payMsg').textContent=lang==='ar'?'انسخ الرقم يدويًا':'Copy manually';}
+};
+document.querySelectorAll('#starPicker button').forEach(b=>b.onclick=()=>{selectedRating=Number(b.dataset.v);drawStars()});
+document.getElementById('reviewForm').onsubmit=async e=>{
+  e.preventDefault();
+  const status=document.getElementById('revStatus');const btn=document.getElementById('revSubmit');
+  const name=document.getElementById('revName').value.trim()||(lang==='ar'?'عميل':'Guest');
+  const comment=document.getElementById('revComment').value.trim();if(!comment)return;
+  btn.disabled=true;status.textContent=lang==='ar'?'جاري الإرسال…':'Sending…';
+  try{
+    await fetch(REVIEWS_API,{method:'POST',mode:'no-cors',body:JSON.stringify({name,rating:selectedRating,comment})});
+    reviews.unshift({name,rating:selectedRating,comment,date:new Date().toLocaleDateString('en-GB')});
+    drawReviews();e.target.reset();selectedRating=5;drawStars();
+    status.textContent=lang==='ar'?'شكرًا لتقييمك!':'Thank you!';
+  }catch(e){status.textContent=lang==='ar'?'تعذر الإرسال':'Failed to send';}
+  finally{btn.disabled=false;}
+};
+document.getElementById('enBtn').onclick=()=>setLang('en');
+document.getElementById('arBtn').onclick=()=>setLang('ar');
+document.getElementById('search').oninput=drawItems;
+setLang('en');drawStars();loadReviews();
+</script>
+</body>
+</html>
